@@ -20,10 +20,10 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { label: "Projects Completed", value: 10, suffix: "+", description: "Real-world web & AI projects" },
+  { label: "Projects Completed", value: 12, suffix: "+", description: "Real-world web & AI projects" },
   { label: "Technologies Mastered", value: 15, suffix: "+", description: "Languages, frameworks & tools" },
   { label: "Certifications", value: 5, suffix: "+", description: "AWS, Cloud, Anthropic & Full Stack" },
-  { label: "LeetCode & DSA Solved", value: 250, suffix: "+", description: "Data Structures & Algorithms" }
+  { label: "LeetCode & DSA Solved", value: 100, suffix: "+", description: "Data Structures & Algorithms" }
 ];
 
 export const education = [
@@ -129,6 +129,32 @@ export const experienceData = [
 
 export const projectsData = [
   {
+    id: "ai-interview-copilot",
+    title: "AI Interview Copilot",
+    subtitle: "Adaptive Mock Interview & Candidate Prep Platform",
+    category: "AI",
+    tags: ["AI", "Python", "FastAPI", "React", "Gemini AI", "PostgreSQL", "JWT"],
+    featured: true,
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1200&auto=format&fit=crop",
+    shortDescription: "Full-stack AI mock interview platform featuring adaptive difficulty, resume ATS parsing, automated answer grading, and PDF report generation.",
+    fullDescription: "AI Interview Copilot is a production-quality, full-stack mock interview platform designed to prepare candidates for technical recruitment rounds. It extracts skill graphs from uploaded PDF/DOCX resumes, generates adaptive interview questions matching target profiles, evaluates candidate answers across multiple coaching dimensions, and delivers downloadable PDF reports with recruiter-ready employability scores.",
+    features: [
+      "Secure Auth Gateway with JWT validation and bcrypt password salting.",
+      "Resume ATS Stack Extractor parsing PDF/DOCX attachments into structured skill graphs.",
+      "Adaptive Mock Interview Simulator using Google Gemini AI for Easy/Medium/Hard difficulty scaling.",
+      "Coaching Scoreboards grading responses across Technical, Communication, Problem Solving, Confidence, and Completeness.",
+      "Employability PDF Reports generated dynamically using ReportLab with detailed transcripts and study roadmaps.",
+      "Analytics Dashboard rendering practice heatmaps, progress trends, and company readiness trackers."
+    ],
+    techStack: ["React (Vite)", "Tailwind CSS", "FastAPI", "Python", "Google Gemini API", "ReportLab", "PostgreSQL", "JWT"],
+    architecture: "React SPA frontend -> FastAPI backend REST gateway -> Gemini LLM API integration & resume file parser -> PostgreSQL database & ReportLab PDF generator.",
+    challenges: "Calibrating Gemini prompt pipelines to output deterministic JSON scoring formats and implementing real-time adaptive difficulty scaling during session execution.",
+    learnings: "Mastered full-stack LLM application engineering, async FastAPI architecture, prompt design, structured JSON output validation, and PDF report generation.",
+    github: "https://github.com/sudhiksha-prabhakar/ai-interview-copilot",
+    demo: "https://ai-interview-copilot-sigma.vercel.app",
+    timeline: "2026"
+  },
+  {
     id: "airbnb-clone",
     title: "Airbnb Clone",
     subtitle: "Full-Stack MERN Property Rental Platform",
@@ -149,8 +175,8 @@ export const projectsData = [
     architecture: "React Single Page Application communicating via RESTful API routes with Express/Node server connected to MongoDB Atlas for persistence.",
     challenges: "Handling complex date range overlaps during booking validation and ensuring optimal state sync between cart, booking, and user profile components.",
     learnings: "Mastered MERN architecture, secure JWT session management, custom database schemas, and state normalization.",
-    github: "https://github.com/sudhiksha-prabhakar/airbnb-clone-mern",
-    demo: "#",
+    github: "https://github.com/sudhiksha-prabhakar/airbnb",
+    demo: "https://airbnb-cyan-gamma.vercel.app",
     timeline: "2.5 Months (2024)"
   },
   {
@@ -174,9 +200,82 @@ export const projectsData = [
     architecture: "Frontend built with Streamlit rendering interactive charts -> Backend Python microservices calling Gemini API and Google Maps API for spatial solar analytics -> MySQL database storing user scenarios.",
     challenges: "Calibrating Gemini AI prompt parameters to return structured JSON energy estimations while preventing latency bottlenecks.",
     learnings: "Deepened expertise in prompt engineering, integrating LLM APIs into Python analytical pipelines, and building clean data visualization UIs.",
-    github: "https://github.com/sudhiksha-prabhakar/green-city-simulator",
+    github: "https://github.com/sudhiksha-prabhakar/GreenCity",
     demo: "#",
     timeline: "3 Months (2024)"
+  },
+  {
+    id: "ecommerce-django",
+    title: "Django E-Commerce Platform",
+    subtitle: "Full-Stack Online Retail & Shopping Store",
+    category: "Web",
+    tags: ["Python", "Django", "SQLite", "PostgreSQL", "Bootstrap", "Web"],
+    featured: false,
+    image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=1200&auto=format&fit=crop",
+    shortDescription: "A feature-rich e-commerce store built with Django including product catalog, shopping cart, user accounts, and checkout workflows.",
+    fullDescription: "A full-featured web application engineered with Python and Django framework. Includes customer user registration, interactive product catalogue, cart management, order placement system, payment flow integration, and custom Django Admin portal for product inventory control.",
+    features: [
+      "Dynamic Product Catalog with category filtering, search, and detail views.",
+      "Shopping Cart & Checkout system with real-time price calculations and order summaries.",
+      "User Authentication with account profile registration, login, and order history.",
+      "Django ORM Relational Schema mapping products, categories, users, orders, and order items.",
+      "Admin Portal for inventory management, stock updates, and order status management."
+    ],
+    techStack: ["Python", "Django", "HTML5", "CSS3", "JavaScript", "SQLite / PostgreSQL", "Bootstrap"],
+    architecture: "Django MVT (Model-View-Template) architectural pattern powered by Django ORM connected to relational SQL database.",
+    challenges: "Implementing session-based shopping carts for unauthenticated guests and transitioning seamless order records upon login.",
+    learnings: "Deepened expertise in Django framework, relational database models, authentication decorators, and backend web security.",
+    github: "https://github.com/sudhiksha-prabhakar/ecommerce-django",
+    demo: "#",
+    timeline: "2025"
+  },
+  {
+    id: "mini-social-app",
+    title: "Mini Social Media Platform",
+    subtitle: "Express.js & Web Social Networking App",
+    category: "Web",
+    tags: ["JavaScript", "Express.js", "Node.js", "HTML", "CSS", "Web"],
+    featured: false,
+    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1200&auto=format&fit=crop",
+    shortDescription: "A lightweight social networking app built with Express.js enabling post feeds, user profiles, and real-time updates.",
+    fullDescription: "A mini social media application created to provide core social interaction capabilities. Enables users to publish posts, interact with continuous feed updates, view user profile pages, and handle simple status interactions.",
+    features: [
+      "Interactive Post Feed displaying user posts and activity updates.",
+      "User Profile pages displaying individual posts and bio details.",
+      "RESTful Express.js route controllers managing post creation and retrieval.",
+      "Clean, modern UI designed with Vanilla CSS and responsive HTML5 structures."
+    ],
+    techStack: ["Node.js", "Express.js", "JavaScript", "HTML5", "CSS3"],
+    architecture: "Node/Express backend handling REST routing and server-side logic -> HTML/CSS client rendering interactive social feed.",
+    challenges: "Structuring RESTful route handlers for clean URL parameter handling and state updates.",
+    learnings: "Hands-on experience in backend Express.js route architecture, middleware implementation, and web component styling.",
+    github: "https://github.com/sudhiksha-prabhakar/mini-social-app",
+    demo: "#",
+    timeline: "2025"
+  },
+  {
+    id: "leetcode-solutions",
+    title: "LeetCode & DSA Solutions Library",
+    subtitle: "Collection of 100+ Data Structures & Algorithms Solutions",
+    category: "Web",
+    tags: ["Python", "C++", "Java", "DSA", "Algorithms", "LeetCode"],
+    featured: false,
+    image: "https://images.unsplash.com/photo-1516116211223-48a989688602?q=80&w=1200&auto=format&fit=crop",
+    shortDescription: "Curated repository of 100+ optimized algorithmic solutions on LeetCode.",
+    fullDescription: "A structured codebase repository compiling well-documented solutions for 100+ Data Structures and Algorithms problems solved on LeetCode and competitive programming platforms. Covers Arrays, Strings, Hashing, Two Pointers, Trees, Graphs, Dynamic Programming, and Backtracking.",
+    features: [
+      "100+ Verified Solutions with optimal time and space complexity annotations.",
+      "Category breakdown covering Arrays, Graphs, Dynamic Programming, Recursion, and Sorting.",
+      "Multi-language code implementations written in Python, C++, and Java.",
+      "Unit test cases and runtime benchmarks included for algorithmic verification."
+    ],
+    techStack: ["Python", "C++", "Java", "DSA", "Algorithms"],
+    architecture: "Modular directory organization categorized by problem difficulty (Easy, Medium, Hard) and data structure topic.",
+    challenges: "Optimizing algorithmic space complexity and achieving optimal runtime percentiles on competitive judge systems.",
+    learnings: "Mastery of fundamental data structures, memory complexity optimization, and problem-solving patterns.",
+    github: "https://github.com/sudhiksha-prabhakar/leetcode-solutions",
+    demo: "https://leetcode.com/sudhikshap",
+    timeline: "Ongoing (2024 - Present)"
   },
   {
     id: "sightsense-ai",
@@ -343,31 +442,11 @@ export const codingProfiles = [
     name: "LeetCode",
     username: "@sudhikshap",
     icon: "SiLeetcode",
-    stats: "250+ Problems Solved | DSA Mastery",
+    stats: "100+ Problems Solved | DSA Mastery",
     color: "from-amber-600 to-yellow-600",
     url: "https://leetcode.com/sudhikshap",
-    badge: "50+ Days Streak",
+    badge: "Active Solved",
     highlights: ["Array & Hashing", "Trees & Graphs", "Dynamic Programming"]
-  },
-  {
-    name: "HackerRank",
-    username: "Sudhiksha P",
-    icon: "FaHackerrank",
-    stats: "5-Star Badges in Python & Problem Solving",
-    color: "from-emerald-600 to-teal-700",
-    url: "https://hackerrank.com",
-    badge: "5 Stars",
-    highlights: ["Python Specialist", "SQL Gold Badge", "Data Structures"]
-  },
-  {
-    name: "CodeChef",
-    username: "sudhiksha_p",
-    icon: "SiCodechef",
-    stats: "Competitive Programming Participant",
-    color: "from-amber-700 to-orange-800",
-    url: "https://codechef.com",
-    badge: "Competitive",
-    highlights: ["Algorithm Challenges", "Contest Participant", "C++ & Java"]
   }
 ];
 

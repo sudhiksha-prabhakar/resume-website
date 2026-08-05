@@ -13,12 +13,16 @@ export default function Contact() {
     e.preventDefault();
     setLoading(true);
 
-    // Simulate fast async send with confetti trigger
+    const subject = encodeURIComponent(formData.subject || 'Portfolio Contact Form Submission');
+    const body = encodeURIComponent(`From: ${formData.name} (${formData.email})\n\nMessage:\n${formData.message}`);
+    
+    // Open default email client with pre-filled message to sudhikshap3@gmail.com
+    window.location.href = `mailto:${personalInfo.email}?subject=${subject}&body=${body}`;
+
     setTimeout(() => {
       setLoading(false);
       setSubmitted(true);
 
-      // Trigger confetti celebration!
       try {
         confetti({
           particleCount: 80,
@@ -33,7 +37,7 @@ export default function Contact() {
         setSubmitted(false);
         setFormData({ name: '', email: '', subject: '', message: '' });
       }, 4000);
-    }, 1000);
+    }, 500);
   };
 
   return (

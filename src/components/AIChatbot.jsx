@@ -41,7 +41,9 @@ export default function AIChatbot({ isOpen, onClose }) {
       const qLower = query.toLowerCase();
 
       if (qLower.includes("project") || qLower.includes("work") || qLower.includes("built")) {
-        botResponse = `Sudhiksha has built several impressive projects:\n1. 🌟 **Green City Simulator** - AI Solar Planning app using Gemini API, Python & Streamlit.\n2. 🏠 **Airbnb Clone** - MERN stack property rental platform with JWT auth.\n3. 📊 **SQL Data Cleaning & EDA** - MySQL analytical transformations on tech layoffs data.\n4. 🛍️ **E-Commerce Web App** - Django & Python store with full cart & admin portal.`;
+        botResponse = `Sudhiksha has built several impressive projects:\n1. 🤖 **AI Interview Copilot** - Adaptive Mock Interview & resume ATS platform using FastAPI, React & Gemini AI.\n2. 🌟 **Green City Simulator** - AI Solar Planning app using Gemini API, Python & Streamlit.\n3. 🏠 **Airbnb Clone** - MERN stack property rental platform with JWT auth.\n4. 🛍️ **Django E-Commerce Store** - Django & Python web app with cart & admin portal.\n5. 💡 **LeetCode & DSA Solutions** - Repository of 100+ solved algorithmic challenges.`;
+      } else if (qLower.includes("dsa") || qLower.includes("leetcode") || qLower.includes("code")) {
+        botResponse = `Sudhiksha has solved **100+ DSA & LeetCode problems** across Arrays, Strings, Trees, Graphs, Dynamic Programming, and Backtracking! Check out her solutions repository on GitHub at [github.com/sudhiksha-prabhakar/leetcode-solutions](https://github.com/sudhiksha-prabhakar/leetcode-solutions).`;
       } else if (qLower.includes("gpa") || qLower.includes("education") || qLower.includes("college") || qLower.includes("study")) {
         botResponse = `Sudhiksha is pursuing her **B.E. in Computer Science & Engineering** at Jyothy Institute of Technology, Bengaluru (2023–2027) with a stellar GPA of **8.91 / 10**! Prior to this, she scored 92.8% in Pre-University and 90% in SSLC.`;
       } else if (qLower.includes("skill") || qLower.includes("stack") || qLower.includes("technolog") || qLower.includes("language")) {

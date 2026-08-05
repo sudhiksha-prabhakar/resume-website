@@ -97,7 +97,7 @@ export default function Hero({ onOpenResume }) {
                 ☁️ AWS & GCP Certified
               </span>
               <span className="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800/80 text-xs font-mono text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                ⚡ 250+ LeetCode Solved
+                ⚡ 100+ LeetCode Solved
               </span>
             </div>
 

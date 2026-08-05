@@ -1,15 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { codingProfiles } from '../data/portfolioData';
-import { FaGithub, FaHackerrank } from 'react-icons/fa';
-import { SiLeetcode, SiCodechef } from 'react-icons/si';
+import { FaGithub } from 'react-icons/fa';
+import { SiLeetcode } from 'react-icons/si';
 import { FiExternalLink, FiTrendingUp, FiCheck } from 'react-icons/fi';
 
 const iconMap = {
   FaGithub: <FaGithub className="w-8 h-8 text-white" />,
-  SiLeetcode: <SiLeetcode className="w-8 h-8 text-amber-500" />,
-  FaHackerrank: <FaHackerrank className="w-8 h-8 text-emerald-400" />,
-  SiCodechef: <SiCodechef className="w-8 h-8 text-amber-600" />
+  SiLeetcode: <SiLeetcode className="w-8 h-8 text-amber-500" />
 };
 
 export default function CodingProfiles() {
@@ -29,7 +27,7 @@ export default function CodingProfiles() {
         </div>
 
         {/* Profiles Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
           {codingProfiles.map((prof, idx) => (
             <motion.a
               key={idx}
