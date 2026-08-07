@@ -216,7 +216,7 @@ export const projectsData = [
     category: "AI",
     tags: ["AI", "Python", "Streamlit", "Gemini AI", "Google Maps API", "MySQL"],
     featured: true,
-    image: "https://images.unsplash.com/photo-1509391365360-2e959784a276?q=80&w=1200&auto=format&fit=crop",
+    image: "/projects/green-city-simulator.png",
     shortDescription: "AI-powered application that recommends optimal solar panel placement and estimates energy generation using maps and AI.",
     fullDescription: "Green City Simulator is an intelligent sustainability decision-support tool. It processes geographical and consumption parameters, leverages Gemini AI for climate and irradiance estimations, and generates accurate solar panel sizing, ROI forecasts, and microgrid distribution strategies.",
     features: [
@@ -289,8 +289,8 @@ export const projectsData = [
     subtitle: "Collection of 100+ Data Structures & Algorithms Solutions",
     category: "Web",
     tags: ["Python", "C++", "Java", "DSA", "Algorithms", "LeetCode"],
-    featured: false,
-    image: "https://images.unsplash.com/photo-1516116211223-48a989688602?q=80&w=1200&auto=format&fit=crop",
+    featured: true,
+    image: "/projects/leetcode-dsa.png",
     shortDescription: "Curated repository of 100+ optimized algorithmic solutions on LeetCode.",
     fullDescription: "A structured codebase repository compiling well-documented solutions for 100+ Data Structures and Algorithms problems solved on LeetCode and competitive programming platforms. Covers Arrays, Strings, Hashing, Two Pointers, Trees, Graphs, Dynamic Programming, and Backtracking.",
     features: [
