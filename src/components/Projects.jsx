@@ -81,14 +81,14 @@ export default function Projects() {
                 {/* Content Body */}
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                   <div>
-                    <h4 className="text-xl font-bold text-stone-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
+                    <h4 className="text-xl font-bold text-[#3b2a20] group-hover:text-[#a45a47] transition-colors">
                       {project.title}
                     </h4>
-                    <p className="text-xs font-semibold text-stone-500 dark:text-stone-400 mt-1">
+                    <p className="text-xs font-semibold text-[#6e5a4d] mt-1">
                       {project.subtitle}
                     </p>
 
-                    <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 mt-3 leading-relaxed line-clamp-3">
+                    <p className="text-xs sm:text-sm text-[#4a2c20]/80 mt-3 leading-relaxed line-clamp-3">
                       {project.shortDescription}
                     </p>
                   </div>
@@ -98,7 +98,7 @@ export default function Projects() {
                     {project.tags.map((tag, tIdx) => (
                       <span
                         key={tIdx}
-                        className="px-2.5 py-0.5 rounded-md bg-[#f4ede2] dark:bg-[#221c18] text-[11px] font-mono text-stone-600 dark:text-stone-300 border border-[#e8dfd1] dark:border-[#3d3129]"
+                        className="px-2.5 py-0.5 rounded-md bg-[#f4ede2] text-[11px] font-mono font-medium text-[#4a2c20] border border-[#e8dfd1]"
                       >
                         {tag}
                       </span>
@@ -106,10 +106,10 @@ export default function Projects() {
                   </div>
 
                   {/* Bottom Footer Actions */}
-                  <div className="pt-4 border-t border-[#e8dfd1] dark:border-[#3d3129] flex items-center justify-between">
+                  <div className="pt-4 border-t border-[#e8dfd1] flex items-center justify-between">
                     <button
                       onClick={() => setSelectedProject(project)}
-                      className="text-xs font-mono font-bold text-amber-700 dark:text-amber-400 hover:underline flex items-center gap-1"
+                      className="text-xs font-mono font-bold text-[#a45a47] hover:underline flex items-center gap-1"
                     >
                       Explore Case Study &rarr;
                     </button>
@@ -119,7 +119,7 @@ export default function Projects() {
                         href={project.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-2 rounded-lg bg-[#f4ede2] dark:bg-[#221c18] text-stone-700 dark:text-stone-300 hover:text-amber-600 dark:hover:text-amber-400 transition-colors"
+                        className="p-2 rounded-lg bg-[#f4ede2] text-[#3b2a20] hover:text-[#a45a47] transition-colors"
                         title="GitHub Repository"
                       >
                         <FiGithub className="w-4 h-4" />

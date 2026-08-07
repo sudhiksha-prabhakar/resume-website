@@ -140,7 +140,7 @@ export const projectsData = [
     category: "AI",
     tags: ["AI", "Python", "OpenCV", "YOLO", "PyTorch", "Raspberry Pi", "Text-to-Speech"],
     featured: true,
-    image: "https://images.unsplash.com/photo-1507146426996-ef05306b995a?q=80&w=1200&auto=format&fit=crop",
+    image: "/projects/sightsense-ai.png",
     shortDescription: "Assistive system for visually impaired users that detects objects in real time and provides voice feedback.",
     fullDescription: "SightSense is a major academic research project engineered to empower visually impaired individuals. Combining edge computer vision (YOLOv8 + OpenCV) hosted on Raspberry Pi hardware, it detects obstacle locations, depth cues, and text signs in real-time, converting them into natural spoken audio feedback.",
     features: [
@@ -189,7 +189,7 @@ export const projectsData = [
     category: "AI",
     tags: ["AI", "Python", "FastAPI", "React", "Gemini AI", "PostgreSQL", "JWT"],
     featured: true,
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1200&auto=format&fit=crop",
+    image: "/projects/ai-interview-copilot.png",
     shortDescription: "Full-stack AI mock interview platform featuring adaptive difficulty, resume ATS parsing, automated answer grading, and PDF report generation.",
     fullDescription: "AI Interview Copilot is a production-quality, full-stack mock interview platform designed to prepare candidates for technical recruitment rounds. It extracts skill graphs from uploaded PDF/DOCX resumes, generates adaptive interview questions matching target profiles, evaluates candidate answers across multiple coaching dimensions, and delivers downloadable PDF reports with recruiter-ready employability scores.",
     features: [
