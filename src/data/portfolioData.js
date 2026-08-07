@@ -159,6 +159,30 @@ export const projectsData = [
     timeline: "4 Months (2024)"
   },
   {
+    id: "monday-bi-agent",
+    title: "Monday.com BI Agent",
+    subtitle: "AI-Powered Business Intelligence Assistant",
+    category: "AI",
+    tags: ["AI", "FastAPI", "Python", "Monday.com API", "Gemini AI", "REST APIs"],
+    featured: true,
+    image: "/projects/monday-bi-agent.png",
+    shortDescription: "AI-powered business intelligence assistant integrating with Monday.com API to analyze workspace data and answer natural language queries.",
+    fullDescription: "Developed an AI-powered business intelligence assistant that integrates with the Monday.com API to analyze workspace data and answer natural language queries. Leveraged Gemini AI to generate actionable insights, automate reporting, and simplify project analytics through a scalable FastAPI backend.",
+    features: [
+      "AI-powered natural language query analysis and contextual workspace intent extraction.",
+      "Seamless Monday.com GraphQL & REST API integration for real-time board item fetching.",
+      "Real-time data insights, automated executive summary reporting, and KPI metric calculation.",
+      "Scalable RESTful backend architecture built with Python and FastAPI asynchronous endpoints."
+    ],
+    techStack: ["FastAPI", "Python", "Monday.com API", "Gemini AI", "REST APIs"],
+    architecture: "Natural Language Query -> FastAPI Backend Gateway -> Monday.com API Data Retrieval -> Gemini AI Analytics Engine -> Automated Insights Output.",
+    challenges: "Handling complex GraphQL query pagination across Monday.com boards while ensuring low-latency prompt execution with Gemini AI.",
+    learnings: "Mastered GraphQL API integration, building asynchronous BI analytics microservices, and crafting domain-specific LLM data processing pipelines.",
+    github: "https://github.com/sudhiksha-prabhakar/monday-bi-agent",
+    demo: "#",
+    timeline: "2026"
+  },
+  {
     id: "ai-interview-copilot",
     title: "AI Interview Copilot",
     subtitle: "Adaptive Mock Interview & Candidate Prep Platform",
