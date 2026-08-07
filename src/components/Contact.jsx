@@ -1,43 +1,15 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import confetti from 'canvas-confetti';
 import { personalInfo } from '../data/portfolioData';
-import { FiMail, FiPhone, FiMapPin, FiSend, FiCheck, FiGithub, FiLinkedin } from 'react-icons/fi';
+import { FiMail, FiPhone, FiMapPin, FiGithub, FiLinkedin, FiCopy, FiCheck, FiExternalLink } from 'react-icons/fi';
 
 export default function Contact() {
-  const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
-  const [submitted, setSubmitted] = useState(false);
-  const [loading, setLoading] = useState(false);
+  const [copiedField, setCopiedField] = useState(null);
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setLoading(true);
-
-    const subject = encodeURIComponent(formData.subject || 'Portfolio Contact Form Submission');
-    const body = encodeURIComponent(`From: ${formData.name} (${formData.email})\n\nMessage:\n${formData.message}`);
-    
-    // Open default email client with pre-filled message to sudhikshap3@gmail.com
-    window.location.href = `mailto:${personalInfo.email}?subject=${subject}&body=${body}`;
-
-    setTimeout(() => {
-      setLoading(false);
-      setSubmitted(true);
-
-      try {
-        confetti({
-          particleCount: 80,
-          spread: 70,
-          origin: { y: 0.6 }
-        });
-      } catch (err) {
-        console.log(err);
-      }
-
-      setTimeout(() => {
-        setSubmitted(false);
-        setFormData({ name: '', email: '', subject: '', message: '' });
-      }, 4000);
-    }, 500);
+  const handleCopy = (text, field) => {
+    navigator.clipboard.writeText(text);
+    setCopiedField(field);
+    setTimeout(() => setCopiedField(null), 2500);
   };
 
   return (
@@ -50,167 +22,150 @@ export default function Contact() {
             // Get In Touch
           </h2>
           <h3 className="text-3xl sm:text-4xl font-extrabold text-[#3b2a20] mt-2">
-            Let's Build Something <span className="text-gradient">Impactful</span>
+            Direct <span className="text-gradient">Contact Details</span>
           </h3>
+          <p className="text-xs sm:text-sm text-[#6e5a4d] mt-3 leading-relaxed">
+            Feel free to reach out directly via email, phone, or connect on LinkedIn and GitHub.
+          </p>
           <div className="w-16 h-1 bg-[#3b2a20] mx-auto mt-4 rounded-full" />
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        {/* Contact Cards Grid */}
+        <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
           
-          {/* Left Column: Direct Contact Details */}
+          {/* Email Card */}
           <motion.div
-            className="lg:col-span-5 space-y-6"
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.5 }}
+            className="glass-card-hover p-6 rounded-3xl border border-[#e3d8ca] bg-white text-center flex flex-col items-center justify-between group"
           >
-            <div className="glass-card p-8 rounded-3xl border border-[#e3d8ca] space-y-6">
-              <h4 className="text-xl font-bold text-[#3b2a20]">
-                Contact Information
-              </h4>
-              <p className="text-xs sm:text-sm text-[#6e5a4d] leading-relaxed">
-                Whether you have an exciting full-stack engineering role, freelance project, or collaboration idea — feel free to send a message!
-              </p>
+            <div className="w-14 h-14 rounded-2xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-sm">
+              <FiMail />
+            </div>
 
-              <div className="space-y-4 pt-2">
-                <a
-                  href={`mailto:${personalInfo.email}`}
-                  className="flex items-center gap-4 p-4 rounded-2xl bg-white border border-[#e3d8ca] hover:border-[#4a2c20]/50 transition-colors group"
-                >
-                  <div className="w-12 h-12 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-xl shrink-0 group-hover:scale-105 transition-transform shadow-sm">
-                    <FiMail />
-                  </div>
-                  <div>
-                    <div className="text-[11px] font-mono text-[#6e5a4d]">Direct Email</div>
-                    <div className="text-sm font-bold text-[#3b2a20] group-hover:text-[#a45a47] transition-colors">
-                      {personalInfo.email}
-                    </div>
-                  </div>
-                </a>
+            <h4 className="text-sm font-bold text-[#3b2a20] font-mono uppercase mb-1">
+              Email Address
+            </h4>
+            <p className="text-xs text-[#a45a47] font-semibold mb-6 break-all">
+              {personalInfo.email}
+            </p>
 
-                <a
-                  href={`tel:${personalInfo.phone.replace(/\s+/g, '')}`}
-                  className="flex items-center gap-4 p-4 rounded-2xl bg-white border border-[#e3d8ca] hover:border-[#4a2c20]/50 transition-colors group"
-                >
-                  <div className="w-12 h-12 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-xl shrink-0 group-hover:scale-105 transition-transform shadow-sm">
-                    <FiPhone />
-                  </div>
-                  <div>
-                    <div className="text-[11px] font-mono text-[#6e5a4d]">Phone / WhatsApp</div>
-                    <div className="text-sm font-bold text-[#3b2a20] group-hover:text-[#a45a47] transition-colors">
-                      {personalInfo.phone}
-                    </div>
-                  </div>
-                </a>
+            <div className="w-full space-y-2">
+              <a
+                href={`mailto:${personalInfo.email}`}
+                className="w-full py-2.5 rounded-xl bg-[#3b2a20] hover:bg-[#4a2c20] text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-md"
+              >
+                <FiMail className="w-4 h-4" />
+                <span>Send Email</span>
+              </a>
 
-                <div className="flex items-center gap-4 p-4 rounded-2xl bg-white border border-[#e3d8ca]">
-                  <div className="w-12 h-12 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-xl shrink-0 shadow-sm">
-                    <FiMapPin />
-                  </div>
-                  <div>
-                    <div className="text-[11px] font-mono text-[#6e5a4d]">Location</div>
-                    <div className="text-sm font-bold text-[#3b2a20]">
-                      {personalInfo.location}
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <button
+                onClick={() => handleCopy(personalInfo.email, 'email')}
+                className="w-full py-2 rounded-xl bg-[#f4eee5] hover:bg-[#e8decb] text-[#3b2a20] text-xs font-mono font-semibold flex items-center justify-center gap-2 border border-[#e3d8ca] transition-colors"
+              >
+                {copiedField === 'email' ? (
+                  <>
+                    <FiCheck className="w-4 h-4 text-[#a45a47]" />
+                    <span>Copied to Clipboard!</span>
+                  </>
+                ) : (
+                  <>
+                    <FiCopy className="w-3.5 h-3.5" />
+                    <span>Copy Email</span>
+                  </>
+                )}
+              </button>
             </div>
           </motion.div>
 
-          {/* Right Column: Interactive Form */}
+          {/* Phone Card */}
           <motion.div
-            className="lg:col-span-7"
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="glass-card-hover p-6 rounded-3xl border border-[#e3d8ca] bg-white text-center flex flex-col items-center justify-between group"
           >
-            <div className="glass-card p-8 sm:p-10 rounded-3xl border border-[#e3d8ca]">
-              <form onSubmit={handleSubmit} className="space-y-5">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <label className="block text-xs font-mono font-bold text-[#3b2a20] mb-2">
-                      Your Name *
-                    </label>
-                    <input
-                      type="text"
-                      required
-                      value={formData.name}
-                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      placeholder="e.g. John Doe"
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#e3d8ca] text-[#3b2a20] text-xs sm:text-sm focus:outline-none focus:border-[#3b2a20] transition-colors"
-                    />
-                  </div>
+            <div className="w-14 h-14 rounded-2xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-sm">
+              <FiPhone />
+            </div>
 
-                  <div>
-                    <label className="block text-xs font-mono font-bold text-[#3b2a20] mb-2">
-                      Your Email *
-                    </label>
-                    <input
-                      type="email"
-                      required
-                      value={formData.email}
-                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      placeholder="john@example.com"
-                      className="w-full px-4 py-3 rounded-xl bg-white border border-[#e3d8ca] text-[#3b2a20] text-xs sm:text-sm focus:outline-none focus:border-[#3b2a20] transition-colors"
-                    />
-                  </div>
-                </div>
+            <h4 className="text-sm font-bold text-[#3b2a20] font-mono uppercase mb-1">
+              Phone / WhatsApp
+            </h4>
+            <p className="text-xs text-[#a45a47] font-semibold mb-6">
+              {personalInfo.phone}
+            </p>
 
-                <div>
-                  <label className="block text-xs font-mono font-bold text-[#3b2a20] mb-2">
-                    Subject
-                  </label>
-                  <input
-                    type="text"
-                    value={formData.subject}
-                    onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    placeholder="Job Opportunity / Project Collaboration"
-                    className="w-full px-4 py-3 rounded-xl bg-white border border-[#e3d8ca] text-[#3b2a20] text-xs sm:text-sm focus:outline-none focus:border-[#3b2a20] transition-colors"
-                  />
-                </div>
+            <div className="w-full space-y-2">
+              <a
+                href={`tel:${personalInfo.phone.replace(/\s+/g, '')}`}
+                className="w-full py-2.5 rounded-xl bg-[#3b2a20] hover:bg-[#4a2c20] text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-md"
+              >
+                <FiPhone className="w-4 h-4" />
+                <span>Call Phone</span>
+              </a>
 
-                <div>
-                  <label className="block text-xs font-mono font-bold text-[#3b2a20] mb-2">
-                    Message *
-                  </label>
-                  <textarea
-                    rows="5"
-                    required
-                    value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Write your message here..."
-                    className="w-full px-4 py-3 rounded-xl bg-white border border-[#e3d8ca] text-[#3b2a20] text-xs sm:text-sm focus:outline-none focus:border-[#3b2a20] transition-colors resize-none"
-                  />
-                </div>
+              <button
+                onClick={() => handleCopy(personalInfo.phone, 'phone')}
+                className="w-full py-2 rounded-xl bg-[#f4eee5] hover:bg-[#e8decb] text-[#3b2a20] text-xs font-mono font-semibold flex items-center justify-center gap-2 border border-[#e3d8ca] transition-colors"
+              >
+                {copiedField === 'phone' ? (
+                  <>
+                    <FiCheck className="w-4 h-4 text-[#a45a47]" />
+                    <span>Copied!</span>
+                  </>
+                ) : (
+                  <>
+                    <FiCopy className="w-3.5 h-3.5" />
+                    <span>Copy Phone</span>
+                  </>
+                )}
+              </button>
+            </div>
+          </motion.div>
 
-                {/* Submit Button */}
-                <button
-                  type="submit"
-                  disabled={loading || submitted}
-                  className={`w-full py-4 rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all duration-300 ${
-                    submitted
-                      ? 'bg-[#a45a47] text-white shadow-lg'
-                      : 'bg-[#3b2a20] hover:bg-[#4a2c20] text-white shadow-lg shadow-[#3b2a20]/15 hover:scale-[1.01]'
-                  }`}
-                >
-                  {loading ? (
-                    <span>Sending Message...</span>
-                  ) : submitted ? (
-                    <>
-                      <FiCheck className="w-5 h-5 animate-bounce" />
-                      <span>Message Sent Successfully!</span>
-                    </>
-                  ) : (
-                    <>
-                      <FiSend className="w-4 h-4" />
-                      <span>Send Message</span>
-                    </>
-                  )}
-                </button>
-              </form>
+          {/* Location Card */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="glass-card-hover p-6 rounded-3xl border border-[#e3d8ca] bg-white text-center flex flex-col items-center justify-between group"
+          >
+            <div className="w-14 h-14 rounded-2xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-sm">
+              <FiMapPin />
+            </div>
+
+            <h4 className="text-sm font-bold text-[#3b2a20] font-mono uppercase mb-1">
+              Current Location
+            </h4>
+            <p className="text-xs text-[#a45a47] font-semibold mb-6">
+              {personalInfo.location}
+            </p>
+
+            <div className="w-full flex items-center justify-center gap-3 pt-2">
+              <a
+                href={personalInfo.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-xl bg-[#f4eee5] hover:bg-[#3b2a20] hover:text-white text-[#3b2a20] border border-[#e3d8ca] transition-colors shadow-sm"
+                title="GitHub Profile"
+              >
+                <FiGithub className="w-5 h-5" />
+              </a>
+
+              <a
+                href={personalInfo.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-xl bg-[#f4eee5] hover:bg-[#3b2a20] hover:text-white text-[#3b2a20] border border-[#e3d8ca] transition-colors shadow-sm"
+                title="LinkedIn Profile"
+              >
+                <FiLinkedin className="w-5 h-5" />
+              </a>
             </div>
           </motion.div>
 

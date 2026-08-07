@@ -101,7 +101,7 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
           })}
         </nav>
 
-        {/* Desktop Actions (Terminal, Dark Toggle) */}
+        {/* Desktop Actions (Terminal) */}
         <div className="hidden md:flex items-center gap-3">
           <button
             onClick={onOpenTerminal}
@@ -111,23 +111,16 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
             <FiTerminal className="w-4 h-4 text-[#3b2a20]" />
             <span>Terminal</span>
           </button>
-
-          <button
-            onClick={toggleTheme}
-            className="p-2.5 rounded-xl bg-white hover:bg-[#f4eee5] text-[#3b2a20] border border-[#e3d8ca] transition-all hover:rotate-12 shadow-sm"
-            title="Toggle Theme"
-          >
-            {theme === 'dark' ? <FiSun className="w-4 h-4 text-[#a45a47]" /> : <FiMoon className="w-4 h-4 text-[#3b2a20]" />}
-          </button>
         </div>
 
         {/* Mobile controls */}
         <div className="flex md:hidden items-center gap-2">
           <button
-            onClick={toggleTheme}
+            onClick={onOpenTerminal}
             className="p-2 rounded-lg bg-white text-[#3b2a20] border border-[#e3d8ca]"
+            title="CLI Terminal"
           >
-            {theme === 'dark' ? <FiSun className="w-4 h-4" /> : <FiMoon className="w-4 h-4" />}
+            <FiTerminal className="w-4 h-4" />
           </button>
           
           <button
