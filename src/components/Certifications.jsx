@@ -66,18 +66,8 @@ export default function Certifications() {
               <div className="pt-4 border-t border-[#e3d8ca] flex items-center justify-between text-xs font-mono">
                 <span className="flex items-center gap-1.5 text-[#3b2a20]">
                   <FiCheckCircle className="text-[#a45a47]" />
-                  <span>Credential Verified</span>
+                  <span>Certified Credential</span>
                 </span>
-
-                <a
-                  href={cert.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#3b2a20] hover:text-[#a45a47] font-bold flex items-center gap-1"
-                >
-                  <span>Verify</span>
-                  <FiExternalLink className="w-3.5 h-3.5" />
-                </a>
               </div>
             </motion.div>
           ))}
