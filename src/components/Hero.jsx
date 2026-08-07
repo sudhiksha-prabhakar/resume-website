@@ -157,7 +157,7 @@ export default function Hero({ onOpenResume }) {
               <div className="absolute -inset-1.5 bg-gradient-to-r from-[#e8decb] via-[#4a2c20]/20 to-[#e3d8ca] rounded-3xl blur-lg opacity-70 group-hover:opacity-100 transition duration-500 animate-pulse-slow" />
 
               {/* Photo Container */}
-              <div className="relative rounded-3xl bg-white border border-[#e3d8ca] p-2.5 overflow-hidden shadow-xl">
+              <div className="relative rounded-3xl bg-white border border-[#e3d8ca] p-2.5 overflow-hidden shadow-xl mb-6">
                 <img
                   src={personalInfo.profileImage}
                   alt={personalInfo.name}
@@ -165,17 +165,17 @@ export default function Hero({ onOpenResume }) {
                 />
                 
                 {/* Bottom Overlay Gradient */}
-                <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#3b2a20] via-[#3b2a20]/70 to-transparent flex items-end p-4">
+                <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#3b2a20] via-[#3b2a20]/80 to-transparent flex items-end p-5 z-10">
                   <div>
-                    <h3 className="text-white font-bold text-lg font-mono">{personalInfo.name}</h3>
-                    <p className="text-xs text-[#e8decb] font-medium">Full-Stack & AI Developer</p>
+                    <h3 className="text-white font-extrabold text-xl font-mono tracking-tight">{personalInfo.name}</h3>
+                    <p className="text-xs text-[#e8decb] font-semibold mt-0.5">Full-Stack &amp; AI Developer</p>
                   </div>
                 </div>
               </div>
 
               {/* Floating Badge 1: GPA */}
               <motion.div
-                className="absolute -top-4 -right-4 glass-card p-3 rounded-2xl flex items-center gap-3 shadow-md border border-[#e3d8ca]"
+                className="absolute -top-4 -right-4 glass-card p-3.5 rounded-2xl flex items-center gap-3 shadow-md border border-[#e3d8ca] z-20"
                 animate={{ y: [0, -8, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
               >
@@ -190,7 +190,7 @@ export default function Hero({ onOpenResume }) {
 
               {/* Floating Badge 2: AI & Web Tech */}
               <motion.div
-                className="absolute -bottom-4 -left-4 glass-card p-3 rounded-2xl flex items-center gap-3 shadow-md border border-[#e3d8ca]"
+                className="absolute -bottom-8 -left-6 sm:-bottom-8 sm:-left-10 glass-card p-3.5 rounded-2xl flex items-center gap-3 shadow-lg border border-[#e3d8ca] z-20 bg-white/95 backdrop-blur-md"
                 animate={{ y: [0, 8, 0] }}
                 transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
               >

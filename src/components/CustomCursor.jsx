@@ -23,10 +23,10 @@ export default function CustomCursor() {
       }
     };
 
-    // Smooth ring follower using requestAnimationFrame loop without React re-renders
+    // Ultra-responsive cursor follower with fast zero-lag tracking
     const render = () => {
-      ringX += (mouseX - ringX) * 0.25;
-      ringY += (mouseY - ringY) * 0.25;
+      ringX += (mouseX - ringX) * 0.85;
+      ringY += (mouseY - ringY) * 0.85;
 
       if (ringRef.current) {
         ringRef.current.style.transform = `translate3d(${ringX - 14}px, ${ringY - 14}px, 0)`;
