@@ -382,48 +382,91 @@ export const projectsData = [
 export const certificationsData = [
   {
     title: "AWS Academy Graduate – Cloud Developing",
-    issuer: "Amazon Web Services (AWS)",
+    issuer: "AWS Academy",
     date: "2024",
     icon: "FaAws",
-    badgeColor: "from-amber-500 to-orange-600",
-    description: "Hands-on expertise in AWS cloud services, IAM security, EC2 deployment, S3 storage, Lambda serverless functions, and CloudFormation.",
-    credentialUrl: "https://aws.amazon.com/training/"
+    skillsCovered: "Cloud computing fundamentals, AWS services, application deployment, cloud development concepts.",
+    description: "Cloud computing fundamentals, AWS services, application deployment, cloud development concepts."
   },
   {
     title: "Google Cloud Foundation Certification",
-    issuer: "Google Cloud Platform (GCP)",
+    issuer: "Google Cloud",
     date: "2024",
     icon: "SiGooglecloud",
-    badgeColor: "from-blue-500 to-indigo-600",
-    description: "Core cloud architecture concepts, Compute Engine, BigQuery analytics, Google Cloud storage, and DevOps fundamentals.",
-    credentialUrl: "https://cloud.google.com/certification"
+    skillsCovered: "Google Cloud Platform (GCP), compute, storage, networking, IAM, cloud fundamentals.",
+    description: "Google Cloud Platform (GCP), compute, storage, networking, IAM, cloud fundamentals."
   },
   {
-    title: "Full Stack Programming (MERN & Java)",
-    issuer: "Industry Certification",
-    date: "2023 - 2024",
-    icon: "Code2",
-    badgeColor: "from-emerald-500 to-teal-600",
-    description: "Comprehensive mastery in HTML5, CSS3, JavaScript ES6+, React.js, Node.js, Java OOP, and RESTful API engineering.",
-    credentialUrl: "#"
-  },
-  {
-    title: "Claude 101, Platform 101 & Claude Code 101",
-    issuer: "Anthropic",
+    title: "Full Stack Programming (HTML, CSS, Java, JavaScript)",
+    issuer: "Training Institute",
     date: "2024",
-    icon: "BrainCircuit",
-    badgeColor: "from-purple-500 to-pink-600",
-    description: "Advanced AI prompt engineering, API integrations, agentic workflows, and LLM application development certified by Anthropic.",
-    credentialUrl: "https://anthropic.com"
+    icon: "Code2",
+    skillsCovered: "Frontend development (HTML, CSS, JavaScript), Core Java, web application development.",
+    description: "Frontend development (HTML, CSS, JavaScript), Core Java, web application development."
+  },
+  {
+    title: "Core Java",
+    issuer: "Training Institute",
+    date: "2024",
+    icon: "FaJava",
+    skillsCovered: "OOP, classes, objects, inheritance, polymorphism, exception handling, collections, file handling.",
+    description: "OOP, classes, objects, inheritance, polymorphism, exception handling, collections, file handling."
+  },
+  {
+    title: "JDBC & GUI Fundamentals",
+    issuer: "Training Institute",
+    date: "2024",
+    icon: "SiMysql",
+    skillsCovered: "Java Database Connectivity (JDBC), MySQL integration, Swing/AWT GUI development.",
+    description: "Java Database Connectivity (JDBC), MySQL integration, Swing/AWT GUI development."
   },
   {
     title: "Advanced Python Programming",
-    issuer: "Specialization Certificate",
+    issuer: "Training Institute",
     date: "2023",
     icon: "SiPython",
-    badgeColor: "from-yellow-500 to-amber-600",
-    description: "Deep dive into Python object-oriented programming, data structures, file I/O, decorators, generators, and data analytics libraries.",
-    credentialUrl: "#"
+    skillsCovered: "Python programming, modules, file handling, OOP, advanced concepts, automation.",
+    description: "Python programming, modules, file handling, OOP, advanced concepts, automation."
+  },
+  {
+    title: "Data Exchange Formats – XML & JSON",
+    issuer: "Training Institute",
+    date: "2024",
+    icon: "FiLayers",
+    skillsCovered: "XML, JSON, parsing, API data formats, data serialization.",
+    description: "XML, JSON, parsing, API data formats, data serialization."
+  },
+  {
+    title: "Introduction to Claude",
+    issuer: "Anthropic",
+    date: "2024",
+    icon: "BrainCircuit",
+    skillsCovered: "Fundamentals of Claude AI, prompt engineering, AI-assisted workflows.",
+    description: "Fundamentals of Claude AI, prompt engineering, AI-assisted workflows."
+  },
+  {
+    title: "Claude 101",
+    issuer: "Anthropic",
+    date: "2024",
+    icon: "BrainCircuit",
+    skillsCovered: "Claude basics, effective prompting, reasoning techniques.",
+    description: "Claude basics, effective prompting, reasoning techniques."
+  },
+  {
+    title: "Claude Platform 101",
+    issuer: "Anthropic",
+    date: "2024",
+    icon: "BrainCircuit",
+    skillsCovered: "Using the Claude platform, APIs, integrations, developer workflow.",
+    description: "Using the Claude platform, APIs, integrations, developer workflow."
+  },
+  {
+    title: "Claude Code 101",
+    issuer: "Anthropic",
+    date: "2024",
+    icon: "BrainCircuit",
+    skillsCovered: "AI-assisted coding, debugging, software development with Claude.",
+    description: "AI-assisted coding, debugging, software development with Claude."
   }
 ];
 
