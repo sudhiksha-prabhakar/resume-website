@@ -134,6 +134,31 @@ export const experienceData = [
 
 export const projectsData = [
   {
+    id: "sightsense-ai",
+    title: "SightSense – AI Powered Visual System",
+    subtitle: "Real-Time Visual Interpretation for Visually Impaired (Major Academic Project)",
+    category: "AI",
+    tags: ["AI", "Python", "OpenCV", "YOLO", "PyTorch", "Raspberry Pi", "Text-to-Speech"],
+    featured: true,
+    image: "https://images.unsplash.com/photo-1507146426996-ef05306b995a?q=80&w=1200&auto=format&fit=crop",
+    shortDescription: "Assistive system for visually impaired users that detects objects in real time and provides voice feedback.",
+    fullDescription: "SightSense is a major academic research project engineered to empower visually impaired individuals. Combining edge computer vision (YOLOv8 + OpenCV) hosted on Raspberry Pi hardware, it detects obstacle locations, depth cues, and text signs in real-time, converting them into natural spoken audio feedback.",
+    features: [
+      "Real-time object detection and spatial classification using optimized YOLO and OpenCV models.",
+      "PyTorch neural network inference running efficiently on Raspberry Pi edge hardware.",
+      "Text-to-Speech (TTS) audio synthesizer delivering clear, contextual voice cues.",
+      "Obstacle distance estimation and auditory warnings for safe navigation.",
+      "Published research paper detailing system architecture and low-latency computer vision pipeline."
+    ],
+    techStack: ["Python", "OpenCV", "YOLO", "PyTorch", "Raspberry Pi", "Text-to-Speech"],
+    architecture: "Raspberry Pi camera input -> OpenCV video frame preprocessing -> YOLO/PyTorch object detection inference -> Distance math engine -> Text-to-Speech audio synthesizer output.",
+    challenges: "Optimizing YOLO neural network weights to achieve high FPS inference on resource-constrained Raspberry Pi hardware without frame drop.",
+    learnings: "Advanced computer vision, model quantization, edge device hardware integration, and accessibility engineering.",
+    github: "https://github.com/sudhiksha-prabhakar/sightsense-ai",
+    demo: "#",
+    timeline: "4 Months (2024)"
+  },
+  {
     id: "ai-interview-copilot",
     title: "AI Interview Copilot",
     subtitle: "Adaptive Mock Interview & Candidate Prep Platform",
@@ -281,31 +306,6 @@ export const projectsData = [
     github: "https://github.com/sudhiksha-prabhakar/leetcode-solutions",
     demo: "https://leetcode.com/sudhikshap",
     timeline: "Ongoing (2024 - Present)"
-  },
-  {
-    id: "sightsense-ai",
-    title: "SightSense – AI Powered Visual System",
-    subtitle: "Real-Time Visual Interpretation for Visually Impaired (Major Academic Project)",
-    category: "AI",
-    tags: ["AI", "Python", "OpenCV", "YOLO", "PyTorch", "Raspberry Pi", "Text-to-Speech"],
-    featured: true,
-    image: "https://images.unsplash.com/photo-1507146426996-ef05306b995a?q=80&w=1200&auto=format&fit=crop",
-    shortDescription: "Assistive system for visually impaired users that detects objects in real time and provides voice feedback.",
-    fullDescription: "SightSense is a major academic research project engineered to empower visually impaired individuals. Combining edge computer vision (YOLOv8 + OpenCV) hosted on Raspberry Pi hardware, it detects obstacle locations, depth cues, and text signs in real-time, converting them into natural spoken audio feedback.",
-    features: [
-      "Real-time object detection and spatial classification using optimized YOLO and OpenCV models.",
-      "PyTorch neural network inference running efficiently on Raspberry Pi edge hardware.",
-      "Text-to-Speech (TTS) audio synthesizer delivering clear, contextual voice cues.",
-      "Obstacle distance estimation and auditory warnings for safe navigation.",
-      "Published research paper detailing system architecture and low-latency computer vision pipeline."
-    ],
-    techStack: ["Python", "OpenCV", "YOLO", "PyTorch", "Raspberry Pi", "Text-to-Speech"],
-    architecture: "Raspberry Pi camera input -> OpenCV video frame preprocessing -> YOLO/PyTorch object detection inference -> Distance math engine -> Text-to-Speech audio synthesizer output.",
-    challenges: "Optimizing YOLO neural network weights to achieve high FPS inference on resource-constrained Raspberry Pi hardware without frame drop.",
-    learnings: "Advanced computer vision, model quantization, edge device hardware integration, and accessibility engineering.",
-    github: "https://github.com/sudhiksha-prabhakar/sightsense-ai",
-    demo: "#",
-    timeline: "4 Months (2024)"
   },
   {
     id: "podcast-summarizer",

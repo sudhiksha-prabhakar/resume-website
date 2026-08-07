@@ -57,12 +57,13 @@ ${personalInfo.bio}`
       case 'projects':
         newHistory.push({
           type: 'output',
-          content: `1. AI Interview Copilot (Python, FastAPI, React, Gemini AI, ReportLab)
-2. Green City Simulator - AI Solar Planning (Python, Streamlit, Gemini AI)
-3. Full-Stack Airbnb Clone (MongoDB, Express, React, Node)
-4. Django E-Commerce Platform (Python, Django, SQL)
-5. Mini Social Media Platform (Node.js, Express.js, HTML, CSS)
-6. LeetCode & DSA Solutions Library (100+ Solved DSA Problems)`
+          content: `1. SightSense – AI Powered Visual System (Python, OpenCV, YOLO, PyTorch, Raspberry Pi)
+2. AI Interview Copilot (Python, FastAPI, React, Gemini AI, ReportLab)
+3. Green City Simulator - AI Solar Planning (Python, Streamlit, Gemini AI)
+4. Full-Stack Airbnb Clone (MongoDB, Express, React, Node)
+5. Django E-Commerce Platform (Python, Django, SQL)
+6. Mini Social Media Platform (Node.js, Express.js, HTML, CSS)
+7. LeetCode & DSA Solutions Library (100+ Solved DSA Problems)`
         });
         break;
 
