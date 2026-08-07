@@ -8,7 +8,7 @@
   }
 
   body {
-    @apply antialiased text-stone-800 dark:text-stone-100 bg-[#faf6f0] dark:bg-[#181412];
+    @apply antialiased text-[#3b2a20] bg-[#f8f4ee];
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 
@@ -17,35 +17,35 @@
     width: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: #181412;
+    background: #f8f4ee;
   }
   ::-webkit-scrollbar-thumb {
-    background: #3d3129;
+    background: #e3d8ca;
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #d97706;
+    background: #4a2c20;
   }
 }
 
 @layer utilities {
   .glass-card {
-    @apply bg-[#ffffff]/90 dark:bg-[#221c18]/90 border border-stone-200/90 dark:border-[#3d3129]/80 shadow-md backdrop-blur-md;
+    @apply bg-white/95 border border-[#e3d8ca] shadow-sm backdrop-blur-md;
   }
 
   .glass-card-hover {
-    @apply glass-card hover:border-amber-500/50 dark:hover:border-amber-500/50 transition-all duration-300 hover:shadow-amber-500/10 dark:hover:shadow-amber-500/10 hover:-translate-y-0.5;
+    @apply glass-card hover:border-[#4a2c20]/50 transition-all duration-300 hover:shadow-lg hover:shadow-[#3b2a20]/5 hover:-translate-y-0.5;
   }
 
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-700 via-amber-500 to-orange-600 dark:from-amber-400 dark:via-amber-300 dark:to-orange-400;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#3b2a20] via-[#4a2c20] to-[#a45a47];
   }
 
   .text-gradient-cyan {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-amber-600 via-orange-500 to-yellow-600 dark:from-amber-300 dark:via-amber-400 dark:to-yellow-500;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#4a2c20] via-[#6e5a4d] to-[#a45a47];
   }
 
   .text-gradient-pink {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-orange-600 via-amber-600 to-stone-700 dark:from-orange-400 dark:via-amber-400 dark:to-stone-300;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#a45a47] via-[#4a2c20] to-[#3b2a20];
   }
 }

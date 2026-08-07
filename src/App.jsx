@@ -15,14 +15,12 @@ import Achievements from './components/Achievements';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import TerminalWidget from './components/TerminalWidget';
-import AIChatbot from './components/AIChatbot';
 import ResumeModal from './components/ResumeModal';
 import LoadingScreen from './components/LoadingScreen';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
   const [terminalOpen, setTerminalOpen] = useState(false);
-  const [botOpen, setBotOpen] = useState(false);
   const [resumeOpen, setResumeOpen] = useState(false);
 
   return (
@@ -30,13 +28,12 @@ export default function App() {
       {loading ? (
         <LoadingScreen onFinish={() => setLoading(false)} />
       ) : (
-        <div className="relative min-h-screen custom-cursor-active selection:bg-amber-600 selection:text-white">
+        <div className="relative min-h-screen custom-cursor-active selection:bg-[#4a2c20] selection:text-white">
           <CustomCursor />
           <ParticlesBg />
           
           <Navbar
             onOpenTerminal={() => setTerminalOpen(true)}
-            onOpenBot={() => setBotOpen(true)}
           />
 
           <main className="relative z-10">
@@ -58,11 +55,6 @@ export default function App() {
           <TerminalWidget
             isOpen={terminalOpen}
             onClose={() => setTerminalOpen(false)}
-          />
-
-          <AIChatbot
-            isOpen={botOpen}
-            onClose={() => setBotOpen(false)}
           />
 
           <ResumeModal

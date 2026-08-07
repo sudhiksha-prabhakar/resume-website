@@ -30,13 +30,13 @@ const CounterItem = ({ target, suffix, label, description }) => {
 
   return (
     <div ref={ref} className="glass-card-hover p-6 rounded-2xl text-center relative overflow-hidden">
-      <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-amber-500/10 to-orange-500/10 rounded-full blur-xl pointer-events-none" />
-      <h4 className="text-4xl sm:text-5xl font-extrabold text-stone-900 dark:text-white font-mono tracking-tight">
-        <span className="text-gradient">{count}</span>
-        <span className="text-amber-500">{suffix}</span>
+      <div className="absolute top-0 right-0 w-24 h-24 bg-[#e8decb]/40 rounded-full blur-xl pointer-events-none" />
+      <h4 className="text-4xl sm:text-5xl font-extrabold text-[#3b2a20] font-mono tracking-tight">
+        <span>{count}</span>
+        <span className="text-[#a45a47]">{suffix}</span>
       </h4>
-      <p className="text-sm font-semibold text-stone-800 dark:text-stone-200 mt-2">{label}</p>
-      <p className="text-xs text-stone-500 dark:text-stone-400 mt-1">{description}</p>
+      <p className="text-sm font-semibold text-[#3b2a20] mt-2">{label}</p>
+      <p className="text-xs text-[#6e5a4d] mt-1">{description}</p>
     </div>
   );
 };
@@ -48,13 +48,13 @@ export default function About() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
+          <h2 className="text-xs font-mono font-bold tracking-widest text-[#6e5a4d] uppercase">
             // Get To Know Me
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-[#3b2a20] mt-2">
             About <span className="text-gradient">Sudhiksha</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-[#3b2a20] mx-auto mt-4 rounded-full" />
         </div>
 
         {/* Top Grid: Personal Bio & Education Cards */}
@@ -68,36 +68,36 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="glass-card p-8 rounded-3xl relative overflow-hidden border border-[#e8dfd1] dark:border-[#3d3129]">
+            <div className="glass-card p-8 rounded-3xl relative overflow-hidden border border-[#e3d8ca]">
               <div className="space-y-4">
-                <h4 className="text-xl font-bold text-stone-900 dark:text-white flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
+                <h4 className="text-xl font-bold text-[#3b2a20] flex items-center gap-2">
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#4a2c20]" />
                   Passionate Engineer & Problem Solver
                 </h4>
                 
-                <p className="text-stone-600 dark:text-stone-300 leading-relaxed text-sm sm:text-base">
+                <p className="text-[#6e5a4d] leading-relaxed text-sm sm:text-base">
                   {personalInfo.bio}
                 </p>
 
-                <p className="text-stone-600 dark:text-stone-300 leading-relaxed text-sm sm:text-base">
-                  I love building full-stack web platforms that seamlessly bridge user needs with scalable backend architectures and AI intelligence. My expertise spans building microservices, AI analytics apps like <span className="font-semibold text-amber-600 dark:text-amber-400">Green City Simulator</span>, and MERN applications like <span className="font-semibold text-orange-600 dark:text-orange-400">Airbnb Clone</span>.
+                <p className="text-[#6e5a4d] leading-relaxed text-sm sm:text-base">
+                  I love building full-stack web platforms that seamlessly bridge user needs with scalable backend architectures and AI intelligence. My expertise spans building microservices, AI analytics apps like <span className="font-bold text-[#3b2a20]">Green City Simulator</span>, and MERN applications like <span className="font-bold text-[#a45a47]">Airbnb Clone</span>.
                 </p>
 
-                <div className="pt-4 border-t border-[#e8dfd1] dark:border-[#3d3129] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
-                  <div className="flex items-center gap-2 text-stone-700 dark:text-stone-300">
-                    <FiCheckCircle className="text-amber-600 dark:text-amber-400" />
+                <div className="pt-4 border-t border-[#e3d8ca] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
+                  <div className="flex items-center gap-2 text-[#3b2a20]">
+                    <FiCheckCircle className="text-[#4a2c20]" />
                     <span>Location: Bengaluru, India</span>
                   </div>
-                  <div className="flex items-center gap-2 text-stone-700 dark:text-stone-300">
-                    <FiCheckCircle className="text-amber-600 dark:text-amber-400" />
+                  <div className="flex items-center gap-2 text-[#3b2a20]">
+                    <FiCheckCircle className="text-[#4a2c20]" />
                     <span>Degree: B.E. Computer Science</span>
                   </div>
-                  <div className="flex items-center gap-2 text-stone-700 dark:text-stone-300">
-                    <FiCheckCircle className="text-amber-600 dark:text-amber-400" />
+                  <div className="flex items-center gap-2 text-[#3b2a20]">
+                    <FiCheckCircle className="text-[#4a2c20]" />
                     <span>Languages: English, Kannada, Hindi</span>
                   </div>
-                  <div className="flex items-center gap-2 text-stone-700 dark:text-stone-300">
-                    <FiCheckCircle className="text-amber-600 dark:text-amber-400" />
+                  <div className="flex items-center gap-2 text-[#3b2a20]">
+                    <FiCheckCircle className="text-[#4a2c20]" />
                     <span>Focus: SDE / MERN / AI Engineering</span>
                   </div>
                 </div>
@@ -113,31 +113,31 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h4 className="text-lg font-bold text-stone-900 dark:text-white flex items-center gap-2 mb-4">
-              <FiBookOpen className="text-amber-600 dark:text-amber-400" />
+            <h4 className="text-lg font-bold text-[#3b2a20] flex items-center gap-2 mb-4">
+              <FiBookOpen className="text-[#4a2c20]" />
               Education Journey
             </h4>
 
             {education.map((edu, idx) => (
               <div
                 key={idx}
-                className="glass-card-hover p-6 rounded-2xl relative border-l-4 border-l-amber-600 dark:border-l-amber-500"
+                className="glass-card-hover p-6 rounded-2xl relative border-l-4 border-l-[#3b2a20]"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
-                  <h5 className="font-bold text-stone-900 dark:text-white text-base">
+                  <h5 className="font-bold text-[#3b2a20] text-base">
                     {edu.degree}
                   </h5>
-                  <span className="px-3 py-1 rounded-full bg-amber-100/60 dark:bg-amber-950/80 text-amber-700 dark:text-amber-400 text-xs font-mono font-semibold flex items-center gap-1">
+                  <span className="px-3 py-1 rounded-full bg-[#e8decb] text-[#3b2a20] text-xs font-mono font-bold flex items-center gap-1">
                     <FiCalendar className="w-3 h-3" />
                     {edu.period}
                   </span>
                 </div>
 
-                <div className="text-xs font-semibold text-stone-500 dark:text-stone-400 mb-2">
-                  {edu.institution} • <span className="text-amber-600 dark:text-amber-400 font-bold">{edu.score}</span>
+                <div className="text-xs font-semibold text-[#6e5a4d] mb-2">
+                  {edu.institution} • <span className="text-[#a45a47] font-bold">{edu.score}</span>
                 </div>
 
-                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
+                <p className="text-xs text-[#6e5a4d] leading-relaxed">
                   {edu.details}
                 </p>
               </div>

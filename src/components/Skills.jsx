@@ -47,89 +47,98 @@ const iconMap = {
 export default function Skills() {
   const [activeCategory, setActiveCategory] = useState(0);
 
+  const categories = skillCategories.map((cat, idx) => ({ id: idx, label: cat.name }));
+  const filteredSkills = skillCategories[activeCategory].skills;
+
   return (
     <section id="skills" className="py-20 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
-            // Technical Stack
+        <div className="text-center max-w-3xl mx-auto mb-12">
+          <h2 className="text-xs font-mono font-bold tracking-widest text-[#6e5a4d] uppercase">
+            // Tech Stack & Tooling
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
-            Skills & <span className="text-gradient">Proficiencies</span>
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-[#3b2a20] mt-2">
+            Technical <span className="text-gradient">Proficiency</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-[#3b2a20] mx-auto mt-4 rounded-full" />
         </div>
 
         {/* Category Tabs */}
-        <div className="flex flex-wrap justify-center gap-2 mb-12">
-          {skillCategories.map((cat, idx) => (
-            <button
-              key={idx}
-              onClick={() => setActiveCategory(idx)}
-              className={`px-5 py-2.5 rounded-xl text-xs font-bold font-mono transition-all duration-300 flex items-center gap-2 ${
-                activeCategory === idx
-                  ? 'bg-gradient-to-r from-amber-600 via-amber-500 to-orange-600 text-white shadow-lg shadow-amber-500/25 scale-105'
-                  : 'bg-white dark:bg-[#221c18] text-stone-700 dark:text-stone-300 border border-[#e8dfd1] dark:border-[#3d3129] hover:bg-amber-50 dark:hover:bg-[#2d241e]'
-              }`}
-            >
-              <FiLayers className="w-4 h-4" />
-              <span>{cat.name}</span>
-            </button>
-          ))}
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
+          {categories.map((cat) => {
+            const isActive = activeCategory === cat.id;
+            return (
+              <button
+                key={cat.id}
+                onClick={() => setActiveCategory(cat.id)}
+                className={`px-5 py-2.5 rounded-full text-xs font-mono font-bold transition-all duration-300 ${
+                  isActive
+                    ? 'bg-[#3b2a20] text-white shadow-md shadow-[#3b2a20]/15 scale-105'
+                    : 'bg-white text-[#3b2a20] border border-[#e3d8ca] hover:bg-[#f4eee5]'
+                }`}
+              >
+                {cat.label}
+              </button>
+            );
+          })}
         </div>
 
-        {/* Skill Bars Grid */}
+        {/* Skills Grid */}
         <motion.div
-          key={activeCategory}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4 }}
-          className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto"
+          layout
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
-          {skillCategories[activeCategory].skills.map((skill, idx) => (
-            <div
-              key={idx}
-              className="glass-card p-5 rounded-2xl border border-[#e8dfd1] dark:border-[#3d3129] hover:border-amber-500/40 dark:hover:border-amber-500/40 transition-all duration-300 group"
-            >
-              <div className="flex items-center justify-between mb-3">
-                <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-xl bg-[#f4ede2] dark:bg-[#221c18] border border-[#e8dfd1] dark:border-[#3d3129] group-hover:scale-110 transition-transform">
-                    {iconMap[skill.icon] || <FiCode className="w-5 h-5 text-amber-500" />}
-                  </div>
-                  <div>
-                    <h4 className="font-bold text-stone-900 dark:text-white text-sm">
-                      {skill.name}
-                    </h4>
-                    <span className="text-[10px] font-mono text-stone-500 dark:text-stone-400 uppercase tracking-wider">
-                      {skill.category}
+          <AnimatePresence mode="popLayout">
+            {filteredSkills.map((skill) => (
+              <motion.div
+                key={skill.name}
+                layout
+                initial={{ opacity: 0, scale: 0.9 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.3 }}
+                className="bg-white p-6 rounded-2xl border border-[#e3d8ca] relative group overflow-hidden"
+              >
+                <div className="flex items-center justify-between mb-3">
+                  <div className="flex items-center gap-3">
+                    <span className="w-10 h-10 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-xl shadow-sm">
+                      {iconMap[skill.icon] || <FiCode className="w-5 h-5" />}
                     </span>
+                    <div>
+                      <h4 className="font-bold text-[#3b2a20] text-sm group-hover:text-[#a45a47] transition-colors">
+                        {skill.name}
+                      </h4>
+                      <span className="text-[10px] text-[#6e5a4d] font-mono">
+                        {skill.category.toUpperCase()}
+                      </span>
+                    </div>
                   </div>
+
+                  <span className="font-mono text-xs font-bold text-[#4a2c20]">
+                    {skill.level}%
+                  </span>
                 </div>
 
-                <span className="font-mono text-xs font-extrabold text-amber-600 dark:text-amber-400">
-                  {skill.level}%
-                </span>
-              </div>
-
-              {/* Animated Progress Bar */}
-              <div className="w-full h-2.5 bg-[#e8dfd1] dark:bg-[#2d241e] rounded-full overflow-hidden p-0.5">
-                <motion.div
-                  className="h-full bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 rounded-full"
-                  initial={{ width: 0 }}
-                  whileInView={{ width: `${skill.level}%` }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1, ease: 'easeOut', delay: idx * 0.1 }}
-                />
-              </div>
-            </div>
-          ))}
+                {/* Progress Bar */}
+                <div className="w-full h-2 bg-[#e3d8ca] rounded-full overflow-hidden">
+                  <motion.div
+                    className="h-full bg-gradient-to-r from-[#3b2a20] via-[#4a2c20] to-[#a45a47] rounded-full"
+                    initial={{ width: 0 }}
+                    whileInView={{ width: `${skill.level}%` }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 1, ease: 'easeOut' }}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </AnimatePresence>
         </motion.div>
 
         {/* Circular Indicators Bottom Quick Grid */}
-        <div className="mt-16 pt-12 border-t border-[#e8dfd1] dark:border-[#3d3129]">
-          <h4 className="text-center font-mono text-xs font-bold text-stone-500 dark:text-stone-400 uppercase tracking-widest mb-8">
+        <div className="mt-16 pt-12 border-t border-[#e8dfd1]">
+          <h4 className="text-center font-mono text-xs font-bold text-stone-500 uppercase tracking-widest mb-8">
             // Core Domains & Subject Expertise
           </h4>
 

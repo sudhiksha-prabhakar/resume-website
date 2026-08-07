@@ -154,38 +154,38 @@ GitHub: ${personalInfo.github}`
           initial={{ opacity: 0, scale: 0.9, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.9, y: 20 }}
-          className="relative w-full max-w-2xl bg-[#181412] border border-[#3d3129] rounded-2xl shadow-2xl overflow-hidden z-10 font-mono text-xs sm:text-sm"
+          className="relative w-full max-w-2xl bg-[#2d2018] border border-[#4a2c20] rounded-2xl shadow-2xl overflow-hidden z-10 font-mono text-xs sm:text-sm"
         >
           {/* Terminal Title Bar */}
-          <div className="bg-[#221c18] px-4 py-3 border-b border-[#3d3129] flex items-center justify-between select-none">
+          <div className="bg-[#1f1610] px-4 py-3 border-b border-[#4a2c20] flex items-center justify-between select-none">
             <div className="flex items-center gap-2">
               <div className="w-3 h-3 rounded-full bg-rose-500 hover:opacity-80 cursor-pointer" onClick={onClose} />
               <div className="w-3 h-3 rounded-full bg-amber-500" />
               <div className="w-3 h-3 rounded-full bg-emerald-500" />
             </div>
             
-            <div className="flex items-center gap-2 text-stone-400 font-bold text-xs">
-              <FiTerminal className="text-amber-400" />
+            <div className="flex items-center gap-2 text-[#e8decb] font-bold text-xs">
+              <FiTerminal className="text-[#a45a47]" />
               <span>sudhiksha@portfolio:~ (zsh)</span>
             </div>
 
-            <button onClick={onClose} className="text-stone-400 hover:text-white">
+            <button onClick={onClose} className="text-[#e8decb] hover:text-white">
               <FiX className="w-4 h-4" />
             </button>
           </div>
 
           {/* Output Screen */}
-          <div className="p-4 sm:p-6 h-80 sm:h-96 overflow-y-auto space-y-3 bg-[#181412]/90 text-stone-200">
+          <div className="p-4 sm:p-6 h-80 sm:h-96 overflow-y-auto space-y-3 bg-[#2d2018]/95 text-stone-200">
             {history.map((item, index) => (
               <div key={index} className="leading-relaxed">
                 {item.type === 'user' && (
-                  <span className="text-amber-400 font-semibold">{item.content}</span>
+                  <span className="text-[#e8decb] font-semibold">{item.content}</span>
                 )}
                 {item.type === 'system' && (
-                  <span className="text-amber-300 font-medium">{item.content}</span>
+                  <span className="text-amber-200 font-medium">{item.content}</span>
                 )}
                 {item.type === 'output' && (
-                  <pre className="text-stone-300 whitespace-pre-wrap font-mono text-xs mt-1 bg-[#221c18]/80 p-2.5 rounded-lg border border-[#3d3129]">
+                  <pre className="text-stone-300 whitespace-pre-wrap font-mono text-xs mt-1 bg-[#1f1610]/90 p-2.5 rounded-lg border border-[#4a2c20]">
                     {item.content}
                   </pre>
                 )}
@@ -198,8 +198,8 @@ GitHub: ${personalInfo.github}`
           </div>
 
           {/* Command Prompt Input */}
-          <form onSubmit={handleCommand} className="p-3 bg-[#221c18] border-t border-[#3d3129] flex items-center gap-2">
-            <span className="text-amber-400 font-bold">sudhiksha@portfolio:~$</span>
+          <form onSubmit={handleCommand} className="p-3 bg-[#1f1610] border-t border-[#4a2c20] flex items-center gap-2">
+            <span className="text-[#e8decb] font-bold">sudhiksha@portfolio:~$</span>
             <input
               ref={inputRef}
               type="text"
@@ -208,7 +208,7 @@ GitHub: ${personalInfo.github}`
               placeholder="type 'help'..."
               className="flex-1 bg-transparent text-white focus:outline-none font-mono text-xs sm:text-sm"
             />
-            <button type="submit" className="text-stone-400 hover:text-amber-400">
+            <button type="submit" className="text-[#e8decb] hover:text-white">
               <FiCornerDownLeft className="w-4 h-4" />
             </button>
           </form>

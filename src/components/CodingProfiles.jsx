@@ -13,73 +13,61 @@ const iconMap = {
 export default function CodingProfiles() {
   return (
     <section id="profiles" className="py-20 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
-            // Competitive & Code Activity
+          <h2 className="text-xs font-mono font-bold tracking-widest text-[#6e5a4d] uppercase">
+            // Problem Solving & DSA
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
-            Coding <span className="text-gradient">Profiles</span>
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-[#3b2a20] mt-2">
+            Competitive <span className="text-gradient">Coding Profiles</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-[#3b2a20] mx-auto mt-4 rounded-full" />
         </div>
 
-        {/* Profiles Grid */}
-        <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
-          {codingProfiles.map((prof, idx) => (
-            <motion.a
+        {/* Competitive Profiles Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {codingProfiles.map((profile, idx) => (
+            <motion.div
               key={idx}
-              href={prof.url}
-              target="_blank"
-              rel="noopener noreferrer"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="glass-card-hover p-6 rounded-3xl flex flex-col justify-between border border-[#e8dfd1] dark:border-[#3d3129] group"
+              className="glass-card-hover p-6 rounded-3xl border border-[#e3d8ca] relative group flex flex-col justify-between"
             >
               <div>
-                {/* Header Top */}
                 <div className="flex items-center justify-between mb-4">
-                  <div className="p-3.5 rounded-2xl bg-[#181412] border border-[#3d3129] shadow-md group-hover:scale-110 transition-transform">
-                    {iconMap[prof.icon]}
-                  </div>
-                  <span className="px-3 py-1 rounded-full bg-amber-100/60 dark:bg-amber-950/80 text-amber-700 dark:text-amber-400 text-xs font-mono font-bold">
-                    {prof.badge}
+                  <span className="w-12 h-12 rounded-2xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-2xl shadow-sm font-mono font-bold">
+                    {profile.name.charAt(0)}
+                  </span>
+                  <span className="px-3 py-1 rounded-full bg-white text-[#3b2a20] border border-[#e3d8ca] text-[10px] font-mono font-bold">
+                    {profile.badge}
                   </span>
                 </div>
 
-                <h4 className="text-xl font-bold text-stone-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
-                  {prof.name}
-                </h4>
-                <p className="text-xs font-mono text-stone-500 dark:text-stone-400 mt-0.5 mb-3">
-                  {prof.username}
+                <p className="text-xs text-[#6e5a4d] mb-4 font-mono">
+                  {profile.username}
                 </p>
 
-                <p className="text-xs font-semibold text-amber-700 dark:text-amber-400 flex items-center gap-1.5 mb-4">
-                  <FiTrendingUp className="text-amber-500" />
-                  {prof.stats}
-                </p>
-
-                {/* Highlights List */}
-                <div className="space-y-1.5 pt-3 border-t border-[#e8dfd1] dark:border-[#3d3129]">
-                  {prof.highlights.map((item, hIdx) => (
-                    <div key={hIdx} className="flex items-center gap-1.5 text-[11px] text-stone-600 dark:text-stone-400">
-                      <FiCheck className="text-amber-500" />
-                      <span>{item}</span>
-                    </div>
-                  ))}
+                <div className="p-4 rounded-2xl bg-[#f4eee5] border border-[#e3d8ca] mb-6">
+                  <div className="text-lg font-extrabold font-mono text-[#3b2a20]">
+                    {profile.stats}
+                  </div>
                 </div>
               </div>
 
-              {/* Action Footer */}
-              <div className="pt-4 mt-4 flex items-center justify-between text-xs font-mono font-bold text-stone-700 dark:text-stone-300 group-hover:text-amber-600 dark:group-hover:text-amber-400">
-                <span>Visit Profile</span>
-                <FiExternalLink className="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-              </div>
-            </motion.a>
+              <a
+                href={profile.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3 rounded-xl bg-[#3b2a20] hover:bg-[#4a2c20] text-white font-semibold text-xs flex items-center justify-center gap-2 transition-all shadow-md"
+              >
+                <span>Visit {profile.name} Profile</span>
+                <FiExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </motion.div>
           ))}
         </div>
 

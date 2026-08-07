@@ -17,21 +17,21 @@ export default function CurrentlyLearning() {
     <section className="py-16 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="glass-card p-8 sm:p-10 rounded-3xl border border-[#e8dfd1] dark:border-[#3d3129] relative overflow-hidden">
-          <div className="absolute -top-10 -right-10 w-40 h-40 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="glass-card p-8 sm:p-10 rounded-3xl border border-[#e3d8ca] relative overflow-hidden">
+          <div className="absolute -top-10 -right-10 w-40 h-40 bg-[#e8decb]/40 rounded-full blur-3xl pointer-events-none" />
 
           {/* Section Header */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
             <div>
-              <div className="inline-flex items-center gap-2 text-xs font-mono font-bold text-amber-600 dark:text-amber-400 uppercase tracking-widest">
-                <FiBookOpen className="w-4 h-4 animate-bounce" />
+              <div className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#4a2c20] uppercase tracking-widest">
+                <FiBookOpen className="w-4 h-4 text-[#a45a47] animate-bounce" />
                 Continuous Growth
               </div>
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-stone-900 dark:text-white mt-1">
-                Currently <span className="text-gradient">Learning & Exploring</span>
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-[#3b2a20] mt-1">
+                Currently <span className="text-gradient">Learning &amp; Exploring</span>
               </h3>
             </div>
-            <p className="text-xs text-stone-500 dark:text-stone-400 max-w-md">
+            <p className="text-xs text-[#6e5a4d] max-w-md">
               Staying ahead of industry trends by expanding expertise into next-generation cloud architectures and advanced AI paradigms.
             </p>
           </div>
@@ -45,25 +45,25 @@ export default function CurrentlyLearning() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.1 }}
-                className="p-4 rounded-2xl bg-[#f4ede2]/80 dark:bg-[#221c18]/80 border border-[#e8dfd1] dark:border-[#3d3129] hover:border-amber-500/50 transition-all hover:scale-105 group"
+                className="p-4 rounded-2xl bg-white border border-[#e3d8ca] hover:border-[#4a2c20]/50 transition-all hover:scale-105 shadow-sm group"
               >
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="p-2 rounded-xl bg-[#181412] border border-[#3d3129]">
-                    {iconMap[item.icon] || <FiCpu className="w-5 h-5 text-amber-400" />}
+                  <div className="p-2 rounded-xl bg-[#e8decb] text-[#3b2a20]">
+                    {iconMap[item.icon] || <FiCpu className="w-5 h-5" />}
                   </div>
                   <div>
-                    <h4 className="font-bold text-stone-900 dark:text-white text-xs">
+                    <h4 className="font-bold text-[#3b2a20] text-xs">
                       {item.name}
                     </h4>
-                    <span className="text-[10px] font-mono text-amber-600 dark:text-amber-400">
+                    <span className="text-[10px] font-mono text-[#a45a47] font-bold">
                       {item.category}
                     </span>
                   </div>
                 </div>
 
-                <div className="w-full bg-[#e8dfd1] dark:bg-[#2d241e] h-1.5 rounded-full overflow-hidden">
+                <div className="w-full bg-[#e3d8ca] h-1.5 rounded-full overflow-hidden">
                   <div
-                    className="bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 h-full rounded-full"
+                    className="bg-gradient-to-r from-[#3b2a20] via-[#4a2c20] to-[#a45a47] h-full rounded-full"
                     style={{ width: `${item.progress}%` }}
                   />
                 </div>

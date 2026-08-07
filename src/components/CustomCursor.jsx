@@ -49,14 +49,14 @@ export default function CustomCursor() {
       {/* Precision dot */}
       <div
         ref={dotRef}
-        className="fixed top-0 left-0 w-2 h-2 bg-amber-500 rounded-full mix-blend-difference pointer-events-none transition-opacity duration-200"
+        className="fixed top-0 left-0 w-2.5 h-2.5 bg-[#4a2c20] rounded-full pointer-events-none transition-opacity duration-200"
         style={{ willChange: 'transform' }}
       />
 
       {/* Trailing follower ring */}
       <div
         ref={ringRef}
-        className="fixed top-0 left-0 w-7 h-7 border border-amber-500/70 rounded-full pointer-events-none transition-opacity duration-200"
+        className="fixed top-0 left-0 w-8 h-8 border border-[#4a2c20]/60 rounded-full pointer-events-none transition-opacity duration-200"
         style={{ willChange: 'transform' }}
       />
     </div>

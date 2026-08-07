@@ -10,43 +10,46 @@ export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('All');
   const [selectedProject, setSelectedProject] = useState(null);
 
-  const filteredProjects = activeFilter === 'All'
+  const filteredProjects = filter === 'All'
     ? projectsData
-    : projectsData.filter((p) => p.category === activeFilter || p.tags.includes(activeFilter));
+    : projectsData.filter((p) => p.category === filter || p.tags.includes(filter));
 
   return (
     <section id="projects" className="py-20 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
-            // Portfolio & Code
+        <div className="text-center max-w-3xl mx-auto mb-12">
+          <h2 className="text-xs font-mono font-bold tracking-widest text-[#6e5a4d] uppercase">
+            // Featured Software Works
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
-            Featured <span className="text-gradient">Projects</span>
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-[#3b2a20] mt-2">
+            Highlighted <span className="text-gradient">Projects</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-[#3b2a20] mx-auto mt-4 rounded-full" />
         </div>
 
-        {/* Filter Chips */}
-        <div className="flex flex-wrap justify-center gap-2 mb-12">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              onClick={() => setActiveFilter(cat)}
-              className={`px-5 py-2.5 rounded-xl text-xs font-bold font-mono transition-all duration-300 ${
-                activeFilter === cat
-                  ? 'bg-gradient-to-r from-amber-600 via-amber-500 to-orange-600 text-white shadow-lg shadow-amber-500/25 scale-105'
-                  : 'bg-white dark:bg-[#221c18] text-stone-700 dark:text-stone-300 border border-[#e8dfd1] dark:border-[#3d3129] hover:bg-amber-50 dark:hover:bg-[#2d241e]'
-              }`}
-            >
-              {cat === 'All' ? '🌟 All Projects' : `# ${cat}`}
-            </button>
-          ))}
+        {/* Filter Categories */}
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
+          {filterCategories.map((cat) => {
+            const isActive = filter === cat;
+            return (
+              <button
+                key={cat}
+                onClick={() => setFilter(cat)}
+                className={`px-4 py-2 rounded-full text-xs font-mono font-bold transition-all duration-300 ${
+                  isActive
+                    ? 'bg-[#3b2a20] text-white shadow-md shadow-[#3b2a20]/15 scale-105'
+                    : 'bg-white text-[#3b2a20] border border-[#e3d8ca] hover:bg-[#f4eee5]'
+                }`}
+              >
+                {cat}
+              </button>
+            );
+          })}
         </div>
 
-        {/* Projects Cards Grid */}
+        {/* Projects Grid */}
         <motion.div
           layout
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"

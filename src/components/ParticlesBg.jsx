@@ -25,7 +25,7 @@ export default function ParticlesBg() {
     const count = 25;
     const particles = [];
     const isDark = theme === 'dark';
-    const color = isDark ? 'rgba(217, 119, 6, ' : 'rgba(180, 133, 89, ';
+    const color = 'rgba(110, 90, 77, ';
 
     for (let i = 0; i < count; i++) {
       particles.push({
