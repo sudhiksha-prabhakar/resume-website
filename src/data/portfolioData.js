@@ -140,7 +140,7 @@ export const projectsData = [
     category: "AI",
     tags: ["AI", "Python", "OpenCV", "YOLO", "PyTorch", "Raspberry Pi", "Text-to-Speech"],
     featured: true,
-    image: "/projects/sightsense-ai.png",
+    image: "https://images.unsplash.com/photo-1507146426996-ef05306b995a?q=80&w=1200&auto=format&fit=crop",
     shortDescription: "Assistive system for visually impaired users that detects objects in real time and provides voice feedback.",
     fullDescription: "SightSense is a major academic research project engineered to empower visually impaired individuals. Combining edge computer vision (YOLOv8 + OpenCV) hosted on Raspberry Pi hardware, it detects obstacle locations, depth cues, and text signs in real-time, converting them into natural spoken audio feedback.",
     features: [
@@ -189,7 +189,7 @@ export const projectsData = [
     category: "AI",
     tags: ["AI", "Python", "FastAPI", "React", "Gemini AI", "PostgreSQL", "JWT"],
     featured: true,
-    image: "/projects/ai-interview-copilot.png",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1200&auto=format&fit=crop",
     shortDescription: "Full-stack AI mock interview platform featuring adaptive difficulty, resume ATS parsing, automated answer grading, and PDF report generation.",
     fullDescription: "AI Interview Copilot is a production-quality, full-stack mock interview platform designed to prepare candidates for technical recruitment rounds. It extracts skill graphs from uploaded PDF/DOCX resumes, generates adaptive interview questions matching target profiles, evaluates candidate answers across multiple coaching dimensions, and delivers downloadable PDF reports with recruiter-ready employability scores.",
     features: [
@@ -240,7 +240,7 @@ export const projectsData = [
     category: "AI",
     tags: ["AI", "Python", "Streamlit", "Gemini AI", "Google Maps API", "MySQL"],
     featured: true,
-    image: "/projects/green-city-simulator.png",
+    image: "https://images.unsplash.com/photo-1509391365360-2e959784a276?q=80&w=1200&auto=format&fit=crop",
     shortDescription: "AI-powered application that recommends optimal solar panel placement and estimates energy generation using maps and AI.",
     fullDescription: "Green City Simulator is an intelligent sustainability decision-support tool. It processes geographical and consumption parameters, leverages Gemini AI for climate and irradiance estimations, and generates accurate solar panel sizing, ROI forecasts, and microgrid distribution strategies.",
     features: [
@@ -314,7 +314,7 @@ export const projectsData = [
     category: "Web",
     tags: ["Python", "C++", "Java", "DSA", "Algorithms", "LeetCode"],
     featured: true,
-    image: "/projects/leetcode-dsa.png",
+    image: "https://images.unsplash.com/photo-1516116211223-48a989688602?q=80&w=1200&auto=format&fit=crop",
     shortDescription: "Curated repository of 100+ optimized algorithmic solutions on LeetCode.",
     fullDescription: "A structured codebase repository compiling well-documented solutions for 100+ Data Structures and Algorithms problems solved on LeetCode and competitive programming platforms. Covers Arrays, Strings, Hashing, Two Pointers, Trees, Graphs, Dynamic Programming, and Backtracking.",
     features: [
