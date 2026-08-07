@@ -56,7 +56,7 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'py-3 bg-white/80 dark:bg-[#0a0d14]/80 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-md'
+          ? 'py-3 bg-[#faf6f0]/90 dark:bg-[#181412]/90 backdrop-blur-md border-b border-[#e8dfd1] dark:border-[#3d3129] shadow-md'
           : 'py-5 bg-transparent'
       }`}
     >
@@ -66,16 +66,16 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
           href="#hero"
           className="flex items-center gap-2 group text-xl font-bold font-mono tracking-tight"
         >
-          <span className="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-cyan-400 flex items-center justify-center text-white shadow-lg shadow-indigo-500/30 group-hover:scale-105 transition-transform">
+          <span className="w-9 h-9 rounded-xl bg-gradient-to-tr from-amber-600 to-orange-500 flex items-center justify-center text-white shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
             <FiCode className="w-5 h-5" />
           </span>
-          <span className="text-slate-900 dark:text-white font-mono">
-            Sudhiksha<span className="text-cyan-500 font-bold">.dev</span>
+          <span className="text-stone-900 dark:text-white font-mono">
+            Sudhiksha<span className="text-amber-600 dark:text-amber-400 font-bold">.dev</span>
           </span>
         </a>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-1 bg-slate-100/60 dark:bg-slate-900/60 p-1.5 rounded-full border border-slate-200/60 dark:border-slate-800/60 backdrop-blur-md">
+        <nav className="hidden md:flex items-center gap-1 bg-[#f4ede2]/80 dark:bg-[#221c18]/80 p-1.5 rounded-full border border-[#e8dfd1] dark:border-[#3d3129] backdrop-blur-md">
           {navLinks.map((link) => {
             const isActive = activeSection === link.href.replace('#', '');
             return (
@@ -84,14 +84,14 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
                 href={link.href}
                 className={`relative px-4 py-1.5 rounded-full text-xs font-semibold transition-colors duration-200 ${
                   isActive
-                    ? 'text-indigo-600 dark:text-cyan-400'
-                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                    ? 'text-amber-700 dark:text-amber-400'
+                    : 'text-stone-600 dark:text-stone-400 hover:text-stone-900 dark:hover:text-white'
                 }`}
               >
                 {isActive && (
                   <motion.span
                     layoutId="activeNavIndicator"
-                    className="absolute inset-0 bg-white dark:bg-slate-800 rounded-full shadow-sm"
+                    className="absolute inset-0 bg-white dark:bg-[#2d241e] rounded-full shadow-sm"
                     transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -105,24 +105,24 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
         <div className="hidden md:flex items-center gap-3">
           <button
             onClick={onOpenTerminal}
-            className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-indigo-50 dark:hover:bg-indigo-950/50 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700/80 transition-all hover:scale-105"
+            className="p-2.5 rounded-xl bg-[#f4ede2] dark:bg-[#221c18] hover:bg-amber-100/50 dark:hover:bg-[#2d241e] text-stone-700 dark:text-stone-300 border border-[#e8dfd1] dark:border-[#3d3129] transition-all hover:scale-105"
             title="Open Interactive CLI Terminal"
           >
-            <FiTerminal className="w-4 h-4 text-emerald-500" />
+            <FiTerminal className="w-4 h-4 text-amber-600 dark:text-amber-400" />
           </button>
 
           <button
             onClick={onOpenBot}
-            className="flex items-center gap-2 px-3 py-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 text-indigo-600 dark:text-cyan-400 border border-indigo-200 dark:border-indigo-800/80 text-xs font-semibold transition-all hover:scale-105"
+            className="flex items-center gap-2 px-3 py-2 rounded-xl bg-amber-100/60 dark:bg-amber-950/40 hover:bg-amber-200/60 dark:hover:bg-amber-900/50 text-amber-700 dark:text-amber-400 border border-amber-300/60 dark:border-amber-800/60 text-xs font-semibold transition-all hover:scale-105"
             title="Ask SudhiBot AI"
           >
-            <FiMessageSquare className="w-4 h-4 text-cyan-400 animate-pulse" />
+            <FiMessageSquare className="w-4 h-4 text-amber-500 animate-pulse" />
             <span>AI Bot</span>
           </button>
 
           <button
             onClick={toggleTheme}
-            className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 text-amber-500 dark:text-cyan-400 border border-slate-200 dark:border-slate-700/80 transition-all hover:rotate-12"
+            className="p-2.5 rounded-xl bg-[#f4ede2] dark:bg-[#221c18] hover:bg-amber-100/50 dark:hover:bg-[#2d241e] text-amber-600 dark:text-amber-400 border border-[#e8dfd1] dark:border-[#3d3129] transition-all hover:rotate-12"
             title="Toggle Theme"
           >
             {theme === 'dark' ? <FiSun className="w-4 h-4" /> : <FiMoon className="w-4 h-4" />}
@@ -133,14 +133,14 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
         <div className="flex md:hidden items-center gap-2">
           <button
             onClick={toggleTheme}
-            className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-amber-500 dark:text-cyan-400"
+            className="p-2 rounded-lg bg-[#f4ede2] dark:bg-[#221c18] text-amber-600 dark:text-amber-400"
           >
             {theme === 'dark' ? <FiSun className="w-4 h-4" /> : <FiMoon className="w-4 h-4" />}
           </button>
           
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+            className="p-2.5 rounded-lg bg-[#f4ede2] dark:bg-[#221c18] text-stone-700 dark:text-stone-200"
           >
             {mobileMenuOpen ? <FiX className="w-5 h-5" /> : <FiMenu className="w-5 h-5" />}
           </button>
@@ -154,7 +154,7 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-white/95 dark:bg-[#0d111a]/95 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800 overflow-hidden"
+            className="md:hidden bg-[#faf6f0]/95 dark:bg-[#181412]/95 backdrop-blur-xl border-b border-[#e8dfd1] dark:border-[#3d3129] overflow-hidden"
           >
             <div className="px-4 pt-3 pb-6 space-y-3">
               <div className="grid grid-cols-2 gap-2 mb-3">
@@ -163,9 +163,9 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
                     setMobileMenuOpen(false);
                     onOpenTerminal();
                   }}
-                  className="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold"
+                  className="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-[#f4ede2] dark:bg-[#221c18] text-xs font-semibold text-stone-800 dark:text-stone-200"
                 >
-                  <FiTerminal className="w-4 h-4 text-emerald-500" />
+                  <FiTerminal className="w-4 h-4 text-amber-600 dark:text-amber-400" />
                   <span>Terminal</span>
                 </button>
 
@@ -174,9 +174,9 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
                     setMobileMenuOpen(false);
                     onOpenBot();
                   }}
-                  className="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/80 text-xs font-semibold text-indigo-600 dark:text-cyan-400"
+                  className="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-amber-100/60 dark:bg-amber-950/60 text-xs font-semibold text-amber-700 dark:text-amber-400"
                 >
-                  <FiMessageSquare className="w-4 h-4 text-cyan-400" />
+                  <FiMessageSquare className="w-4 h-4 text-amber-500" />
                   <span>AI Assistant</span>
                 </button>
               </div>
@@ -186,7 +186,7 @@ export default function Navbar({ onOpenTerminal, onOpenBot }) {
                   key={link.name}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-indigo-50 dark:hover:bg-slate-800"
+                  className="block px-3 py-2 rounded-lg text-sm font-medium text-stone-700 dark:text-stone-300 hover:bg-amber-100/50 dark:hover:bg-[#221c18]"
                 >
                   {link.name}
                 </a>

@@ -30,7 +30,7 @@ export default function App() {
       {loading ? (
         <LoadingScreen onFinish={() => setLoading(false)} />
       ) : (
-        <div className="relative min-h-screen custom-cursor-active selection:bg-cyan-500 selection:text-white">
+        <div className="relative min-h-screen custom-cursor-active selection:bg-amber-600 selection:text-white">
           <CustomCursor />
           <ParticlesBg />
           

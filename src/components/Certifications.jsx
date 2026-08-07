@@ -20,13 +20,13 @@ export default function Certifications() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-indigo-600 dark:text-cyan-400 uppercase">
+          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
             // Verified Credentials
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-2">
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
             Certifications & <span className="text-gradient">Accreditations</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-indigo-500 to-cyan-400 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
         </div>
 
         {/* Certifications Grid */}
@@ -38,7 +38,7 @@ export default function Certifications() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="glass-card-hover p-6 rounded-3xl flex flex-col justify-between border border-slate-200/80 dark:border-slate-800/80 relative overflow-hidden group"
+              className="glass-card-hover p-6 rounded-3xl flex flex-col justify-between border border-[#e8dfd1] dark:border-[#3d3129] relative overflow-hidden group"
             >
               {/* Top Accent Light Beam */}
               <div className={`absolute top-0 inset-x-0 h-1 bg-gradient-to-r ${cert.badgeColor}`} />
@@ -46,30 +46,30 @@ export default function Certifications() {
               <div>
                 {/* Header Icon & Issuer */}
                 <div className="flex items-center justify-between mb-4">
-                  <div className="p-3 rounded-2xl bg-slate-900 border border-slate-800 shadow-md">
-                    {iconMap[cert.icon] || <FiAward className="w-6 h-6 text-indigo-400" />}
+                  <div className="p-3 rounded-2xl bg-[#181412] border border-[#3d3129] shadow-md">
+                    {iconMap[cert.icon] || <FiAward className="w-6 h-6 text-amber-500" />}
                   </div>
-                  <span className="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-xs font-mono font-bold">
+                  <span className="px-3 py-1 rounded-full bg-[#f4ede2] dark:bg-[#221c18] text-stone-600 dark:text-stone-400 border border-[#e8dfd1] dark:border-[#3d3129] text-xs font-mono font-bold">
                     {cert.date}
                   </span>
                 </div>
 
-                <h4 className="text-lg font-bold text-slate-900 dark:text-white group-hover:text-cyan-400 transition-colors">
+                <h4 className="text-lg font-bold text-stone-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
                   {cert.title}
                 </h4>
                 
-                <p className="text-xs font-semibold text-indigo-600 dark:text-cyan-400 mt-1 mb-3">
+                <p className="text-xs font-semibold text-amber-700 dark:text-amber-400 mt-1 mb-3">
                   Issued by {cert.issuer}
                 </p>
 
-                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed">
                   {cert.description}
                 </p>
               </div>
 
               {/* Bottom Footer */}
-              <div className="pt-4 mt-6 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
-                <span className="flex items-center gap-1 text-[11px] font-mono text-emerald-500 font-bold">
+              <div className="pt-4 mt-6 border-t border-[#e8dfd1] dark:border-[#3d3129] flex items-center justify-between">
+                <span className="flex items-center gap-1 text-[11px] font-mono text-amber-600 dark:text-amber-400 font-bold">
                   <FiCheckCircle className="w-3.5 h-3.5" /> Verified Credential
                 </span>
 
@@ -78,7 +78,7 @@ export default function Certifications() {
                     href={cert.credentialUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-cyan-400 transition-colors"
+                    className="p-2 rounded-lg bg-[#f4ede2] dark:bg-[#221c18] text-stone-600 dark:text-stone-400 hover:text-amber-600 dark:hover:text-amber-400 border border-[#e8dfd1] dark:border-[#3d3129] transition-colors"
                     title="Verify Badge"
                   >
                     <FiExternalLink className="w-4 h-4" />

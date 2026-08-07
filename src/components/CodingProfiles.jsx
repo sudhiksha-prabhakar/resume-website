@@ -17,13 +17,13 @@ export default function CodingProfiles() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-indigo-600 dark:text-cyan-400 uppercase">
+          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
             // Competitive & Code Activity
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-2">
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
             Coding <span className="text-gradient">Profiles</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-indigo-500 to-cyan-400 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
         </div>
 
         {/* Profiles Grid */}
@@ -38,36 +38,36 @@ export default function CodingProfiles() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="glass-card-hover p-6 rounded-3xl flex flex-col justify-between border border-slate-200/80 dark:border-slate-800/80 group"
+              className="glass-card-hover p-6 rounded-3xl flex flex-col justify-between border border-[#e8dfd1] dark:border-[#3d3129] group"
             >
               <div>
                 {/* Header Top */}
                 <div className="flex items-center justify-between mb-4">
-                  <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 shadow-md group-hover:scale-110 transition-transform">
+                  <div className="p-3.5 rounded-2xl bg-[#181412] border border-[#3d3129] shadow-md group-hover:scale-110 transition-transform">
                     {iconMap[prof.icon]}
                   </div>
-                  <span className="px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/80 text-indigo-600 dark:text-cyan-400 text-xs font-mono font-bold">
+                  <span className="px-3 py-1 rounded-full bg-amber-100/60 dark:bg-amber-950/80 text-amber-700 dark:text-amber-400 text-xs font-mono font-bold">
                     {prof.badge}
                   </span>
                 </div>
 
-                <h4 className="text-xl font-bold text-slate-900 dark:text-white group-hover:text-cyan-400 transition-colors">
+                <h4 className="text-xl font-bold text-stone-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
                   {prof.name}
                 </h4>
-                <p className="text-xs font-mono text-slate-500 dark:text-slate-400 mt-0.5 mb-3">
+                <p className="text-xs font-mono text-stone-500 dark:text-stone-400 mt-0.5 mb-3">
                   {prof.username}
                 </p>
 
-                <p className="text-xs font-semibold text-indigo-600 dark:text-cyan-300 flex items-center gap-1.5 mb-4">
-                  <FiTrendingUp className="text-emerald-500" />
+                <p className="text-xs font-semibold text-amber-700 dark:text-amber-400 flex items-center gap-1.5 mb-4">
+                  <FiTrendingUp className="text-amber-500" />
                   {prof.stats}
                 </p>
 
                 {/* Highlights List */}
-                <div className="space-y-1.5 pt-3 border-t border-slate-200 dark:border-slate-800">
+                <div className="space-y-1.5 pt-3 border-t border-[#e8dfd1] dark:border-[#3d3129]">
                   {prof.highlights.map((item, hIdx) => (
-                    <div key={hIdx} className="flex items-center gap-1.5 text-[11px] text-slate-600 dark:text-slate-400">
-                      <FiCheck className="text-cyan-400" />
+                    <div key={hIdx} className="flex items-center gap-1.5 text-[11px] text-stone-600 dark:text-stone-400">
+                      <FiCheck className="text-amber-500" />
                       <span>{item}</span>
                     </div>
                   ))}
@@ -75,7 +75,7 @@ export default function CodingProfiles() {
               </div>
 
               {/* Action Footer */}
-              <div className="pt-4 mt-4 flex items-center justify-between text-xs font-mono font-bold text-slate-700 dark:text-slate-300 group-hover:text-cyan-400">
+              <div className="pt-4 mt-4 flex items-center justify-between text-xs font-mono font-bold text-stone-700 dark:text-stone-300 group-hover:text-amber-600 dark:group-hover:text-amber-400">
                 <span>Visit Profile</span>
                 <FiExternalLink className="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </div>

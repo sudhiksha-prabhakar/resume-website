@@ -46,13 +46,13 @@ export default function Contact() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-indigo-600 dark:text-cyan-400 uppercase">
+          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
             // Get In Touch
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-2">
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
             Let's Build Something <span className="text-gradient">Great Together</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-indigo-500 to-cyan-400 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -66,10 +66,10 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
           >
             <div className="space-y-4">
-              <h4 className="text-xl font-bold text-slate-900 dark:text-white">
+              <h4 className="text-xl font-bold text-stone-900 dark:text-white">
                 Contact Information
               </h4>
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 leading-relaxed">
                 Whether you're looking to hire for an SDE, Full-Stack, or Data role, discuss a project collaboration, or just say hello — my inbox is always open!
               </p>
             </div>
@@ -77,37 +77,37 @@ export default function Contact() {
             <div className="space-y-4 pt-2">
               <a
                 href={`mailto:${personalInfo.email}`}
-                className="glass-card-hover p-4 rounded-2xl flex items-center gap-4 border border-slate-200/80 dark:border-slate-800/80 group"
+                className="glass-card-hover p-4 rounded-2xl flex items-center gap-4 border border-[#e8dfd1] dark:border-[#3d3129] group"
               >
-                <div className="p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/80 text-indigo-600 dark:text-cyan-400 group-hover:scale-110 transition-transform">
+                <div className="p-3 rounded-xl bg-amber-100/60 dark:bg-amber-950/80 text-amber-700 dark:text-amber-400 group-hover:scale-110 transition-transform">
                   <FiMail className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400">Email Direct</div>
-                  <div className="text-sm font-bold text-slate-900 dark:text-white">{personalInfo.email}</div>
+                  <div className="text-[11px] font-mono text-stone-500 dark:text-stone-400">Email Direct</div>
+                  <div className="text-sm font-bold text-stone-900 dark:text-white">{personalInfo.email}</div>
                 </div>
               </a>
 
               <a
                 href={`tel:${personalInfo.phone}`}
-                className="glass-card-hover p-4 rounded-2xl flex items-center gap-4 border border-slate-200/80 dark:border-slate-800/80 group"
+                className="glass-card-hover p-4 rounded-2xl flex items-center gap-4 border border-[#e8dfd1] dark:border-[#3d3129] group"
               >
-                <div className="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 group-hover:scale-110 transition-transform">
+                <div className="p-3 rounded-xl bg-orange-100/60 dark:bg-orange-950/80 text-orange-700 dark:text-orange-400 group-hover:scale-110 transition-transform">
                   <FiPhone className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400">Phone / WhatsApp</div>
-                  <div className="text-sm font-bold text-slate-900 dark:text-white">{personalInfo.phone}</div>
+                  <div className="text-[11px] font-mono text-stone-500 dark:text-stone-400">Phone / WhatsApp</div>
+                  <div className="text-sm font-bold text-stone-900 dark:text-white">{personalInfo.phone}</div>
                 </div>
               </a>
 
-              <div className="glass-card p-4 rounded-2xl flex items-center gap-4 border border-slate-200/80 dark:border-slate-800/80">
-                <div className="p-3 rounded-xl bg-cyan-50 dark:bg-cyan-950/80 text-cyan-600 dark:text-cyan-400">
+              <div className="glass-card p-4 rounded-2xl flex items-center gap-4 border border-[#e8dfd1] dark:border-[#3d3129]">
+                <div className="p-3 rounded-xl bg-amber-100/60 dark:bg-amber-950/80 text-amber-700 dark:text-amber-400">
                   <FiMapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-[11px] font-mono text-slate-500 dark:text-slate-400">Location</div>
-                  <div className="text-sm font-bold text-slate-900 dark:text-white">{personalInfo.location}</div>
+                  <div className="text-[11px] font-mono text-stone-500 dark:text-stone-400">Location</div>
+                  <div className="text-sm font-bold text-stone-900 dark:text-white">{personalInfo.location}</div>
                 </div>
               </div>
             </div>
@@ -118,15 +118,15 @@ export default function Contact() {
                 href={personalInfo.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-3 rounded-xl bg-slate-900 text-white font-semibold text-xs flex items-center justify-center gap-2 hover:bg-slate-800 transition-colors"
+                className="flex-1 py-3 rounded-xl bg-[#181412] text-white font-semibold text-xs flex items-center justify-center gap-2 hover:bg-[#28201b] transition-colors"
               >
-                <FiGithub className="w-4 h-4" /> GitHub
+                <FiGithub className="w-4 h-4 text-amber-400" /> GitHub
               </a>
               <a
                 href={personalInfo.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-3 rounded-xl bg-blue-600 text-white font-semibold text-xs flex items-center justify-center gap-2 hover:bg-blue-500 transition-colors"
+                className="flex-1 py-3 rounded-xl bg-amber-700 text-white font-semibold text-xs flex items-center justify-center gap-2 hover:bg-amber-600 transition-colors"
               >
                 <FiLinkedin className="w-4 h-4" /> LinkedIn
               </a>
@@ -143,11 +143,11 @@ export default function Contact() {
           >
             <form
               onSubmit={handleSubmit}
-              className="glass-card p-6 sm:p-8 rounded-3xl space-y-4 border border-slate-200/80 dark:border-slate-800/80 relative"
+              className="glass-card p-6 sm:p-8 rounded-3xl space-y-4 border border-[#e8dfd1] dark:border-[#3d3129] relative"
             >
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-mono font-bold text-slate-700 dark:text-slate-300 mb-1">
+                  <label className="block text-xs font-mono font-bold text-stone-700 dark:text-stone-300 mb-1">
                     Your Name *
                   </label>
                   <input
@@ -156,12 +156,12 @@ export default function Contact() {
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     placeholder="e.g. Alex Smith"
-                    className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500 dark:focus:border-cyan-400 transition-colors"
+                    className="w-full px-4 py-3 rounded-xl bg-[#f4ede2] dark:bg-[#181412] border border-[#e8dfd1] dark:border-[#3d3129] text-stone-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500 dark:focus:border-amber-400 transition-colors"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-mono font-bold text-slate-700 dark:text-slate-300 mb-1">
+                  <label className="block text-xs font-mono font-bold text-stone-700 dark:text-stone-300 mb-1">
                     Your Email *
                   </label>
                   <input
@@ -170,13 +170,13 @@ export default function Contact() {
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     placeholder="alex@company.com"
-                    className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500 dark:focus:border-cyan-400 transition-colors"
+                    className="w-full px-4 py-3 rounded-xl bg-[#f4ede2] dark:bg-[#181412] border border-[#e8dfd1] dark:border-[#3d3129] text-stone-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500 dark:focus:border-amber-400 transition-colors"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-mono font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block text-xs font-mono font-bold text-stone-700 dark:text-stone-300 mb-1">
                   Subject / Role Opportunity
                 </label>
                 <input
@@ -185,12 +185,12 @@ export default function Contact() {
                   value={formData.subject}
                   onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                   placeholder="e.g. SDE / Full-Stack Role Interview"
-                  className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500 dark:focus:border-cyan-400 transition-colors"
+                  className="w-full px-4 py-3 rounded-xl bg-[#f4ede2] dark:bg-[#181412] border border-[#e8dfd1] dark:border-[#3d3129] text-stone-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500 dark:focus:border-amber-400 transition-colors"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-mono font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block text-xs font-mono font-bold text-stone-700 dark:text-stone-300 mb-1">
                   Your Message *
                 </label>
                 <textarea
@@ -199,7 +199,7 @@ export default function Contact() {
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                   placeholder="Write your message here..."
-                  className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-indigo-500 dark:focus:border-cyan-400 transition-colors resize-none"
+                  className="w-full px-4 py-3 rounded-xl bg-[#f4ede2] dark:bg-[#181412] border border-[#e8dfd1] dark:border-[#3d3129] text-stone-900 dark:text-white text-xs sm:text-sm focus:outline-none focus:border-amber-500 dark:focus:border-amber-400 transition-colors resize-none"
                 />
               </div>
 
@@ -209,8 +209,8 @@ export default function Contact() {
                 disabled={loading || submitted}
                 className={`w-full py-4 rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all duration-300 ${
                   submitted
-                    ? 'bg-emerald-600 text-white shadow-lg shadow-emerald-500/20'
-                    : 'bg-gradient-to-r from-indigo-600 via-purple-600 to-cyan-500 text-white shadow-lg shadow-indigo-500/25 hover:shadow-cyan-500/30 hover:scale-[1.01]'
+                    ? 'bg-amber-600 text-white shadow-lg shadow-amber-500/20'
+                    : 'bg-gradient-to-r from-amber-600 via-amber-500 to-orange-600 text-white shadow-lg shadow-amber-500/25 hover:shadow-amber-500/35 hover:scale-[1.01]'
                 }`}
               >
                 {loading ? (

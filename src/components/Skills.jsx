@@ -53,13 +53,13 @@ export default function Skills() {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-mono font-bold tracking-widest text-indigo-600 dark:text-cyan-400 uppercase">
+          <h2 className="text-xs font-mono font-bold tracking-widest text-amber-700 dark:text-amber-400 uppercase">
             // Technical Stack
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-2">
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-stone-900 dark:text-white mt-2">
             Skills & <span className="text-gradient">Proficiencies</span>
           </h3>
-          <div className="w-16 h-1 bg-gradient-to-r from-indigo-500 to-cyan-400 mx-auto mt-4 rounded-full" />
+          <div className="w-16 h-1 bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 mx-auto mt-4 rounded-full" />
         </div>
 
         {/* Category Tabs */}
@@ -70,8 +70,8 @@ export default function Skills() {
               onClick={() => setActiveCategory(idx)}
               className={`px-5 py-2.5 rounded-xl text-xs font-bold font-mono transition-all duration-300 flex items-center gap-2 ${
                 activeCategory === idx
-                  ? 'bg-gradient-to-r from-indigo-600 to-cyan-500 text-white shadow-lg shadow-indigo-500/25 scale-105'
-                  : 'bg-white dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700'
+                  ? 'bg-gradient-to-r from-amber-600 via-amber-500 to-orange-600 text-white shadow-lg shadow-amber-500/25 scale-105'
+                  : 'bg-white dark:bg-[#221c18] text-stone-700 dark:text-stone-300 border border-[#e8dfd1] dark:border-[#3d3129] hover:bg-amber-50 dark:hover:bg-[#2d241e]'
               }`}
             >
               <FiLayers className="w-4 h-4" />
@@ -91,32 +91,32 @@ export default function Skills() {
           {skillCategories[activeCategory].skills.map((skill, idx) => (
             <div
               key={idx}
-              className="glass-card p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800/80 hover:border-indigo-500/40 dark:hover:border-cyan-500/40 transition-all duration-300 group"
+              className="glass-card p-5 rounded-2xl border border-[#e8dfd1] dark:border-[#3d3129] hover:border-amber-500/40 dark:hover:border-amber-500/40 transition-all duration-300 group"
             >
               <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 group-hover:scale-110 transition-transform">
-                    {iconMap[skill.icon] || <FiCode className="w-5 h-5 text-indigo-400" />}
+                  <div className="p-2.5 rounded-xl bg-[#f4ede2] dark:bg-[#221c18] border border-[#e8dfd1] dark:border-[#3d3129] group-hover:scale-110 transition-transform">
+                    {iconMap[skill.icon] || <FiCode className="w-5 h-5 text-amber-500" />}
                   </div>
                   <div>
-                    <h4 className="font-bold text-slate-900 dark:text-white text-sm">
+                    <h4 className="font-bold text-stone-900 dark:text-white text-sm">
                       {skill.name}
                     </h4>
-                    <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+                    <span className="text-[10px] font-mono text-stone-500 dark:text-stone-400 uppercase tracking-wider">
                       {skill.category}
                     </span>
                   </div>
                 </div>
 
-                <span className="font-mono text-xs font-extrabold text-indigo-600 dark:text-cyan-400">
+                <span className="font-mono text-xs font-extrabold text-amber-600 dark:text-amber-400">
                   {skill.level}%
                 </span>
               </div>
 
               {/* Animated Progress Bar */}
-              <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden p-0.5">
+              <div className="w-full h-2.5 bg-[#e8dfd1] dark:bg-[#2d241e] rounded-full overflow-hidden p-0.5">
                 <motion.div
-                  className="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-400 rounded-full"
+                  className="h-full bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 rounded-full"
                   initial={{ width: 0 }}
                   whileInView={{ width: `${skill.level}%` }}
                   viewport={{ once: true }}
@@ -128,8 +128,8 @@ export default function Skills() {
         </motion.div>
 
         {/* Circular Indicators Bottom Quick Grid */}
-        <div className="mt-16 pt-12 border-t border-slate-200 dark:border-slate-800/80">
-          <h4 className="text-center font-mono text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest mb-8">
+        <div className="mt-16 pt-12 border-t border-[#e8dfd1] dark:border-[#3d3129]">
+          <h4 className="text-center font-mono text-xs font-bold text-stone-500 dark:text-stone-400 uppercase tracking-widest mb-8">
             // Core Domains & Subject Expertise
           </h4>
 
@@ -137,14 +137,14 @@ export default function Skills() {
             {['DSA', 'OOP', 'DBMS', 'Web Development', 'AI / GenAI', 'Cloud Computing'].map((domain, i) => (
               <div
                 key={i}
-                className="glass-card p-4 rounded-xl hover:border-indigo-500/50 transition-all hover:scale-105"
+                className="glass-card p-4 rounded-xl hover:border-amber-500/50 transition-all hover:scale-105"
               >
-                <div className="w-10 h-10 mx-auto mb-2 rounded-full bg-gradient-to-tr from-indigo-500 to-cyan-400 p-0.5 flex items-center justify-center">
-                  <div className="w-full h-full bg-slate-900 rounded-full flex items-center justify-center font-mono text-xs text-cyan-300 font-bold">
+                <div className="w-10 h-10 mx-auto mb-2 rounded-full bg-gradient-to-tr from-amber-600 to-orange-500 p-0.5 flex items-center justify-center">
+                  <div className="w-full h-full bg-[#181412] rounded-full flex items-center justify-center font-mono text-xs text-amber-400 font-bold">
                     0{i + 1}
                   </div>
                 </div>
-                <div className="text-xs font-bold text-slate-800 dark:text-slate-200">{domain}</div>
+                <div className="text-xs font-bold text-stone-800 dark:text-stone-200">{domain}</div>
               </div>
             ))}
           </div>

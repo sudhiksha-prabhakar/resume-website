@@ -69,19 +69,19 @@ export default function AIChatbot({ isOpen, onClose }) {
           initial={{ opacity: 0, scale: 0.9, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.9, y: 20 }}
-          className="bg-slate-900 border border-slate-800 rounded-3xl shadow-2xl overflow-hidden flex flex-col h-[500px]"
+          className="bg-[#1c1714] border border-[#3d3129] rounded-3xl shadow-2xl overflow-hidden flex flex-col h-[500px]"
         >
           {/* Bot Header */}
-          <div className="bg-gradient-to-r from-indigo-600 to-cyan-500 p-4 flex items-center justify-between text-white">
+          <div className="bg-gradient-to-r from-amber-700 via-amber-600 to-orange-600 p-4 flex items-center justify-between text-white">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center font-bold">
-                <FaRobot className="w-6 h-6 text-cyan-200 animate-pulse" />
+                <FaRobot className="w-6 h-6 text-amber-200 animate-pulse" />
               </div>
               <div>
                 <h3 className="font-bold text-sm flex items-center gap-1.5">
                   SudhiBot AI <HiSparkles className="w-3.5 h-3.5 text-amber-300" />
                 </h3>
-                <p className="text-[10px] text-cyan-100 font-mono">Portfolio Assistant • Online</p>
+                <p className="text-[10px] text-amber-100 font-mono">Portfolio Assistant • Online</p>
               </div>
             </div>
 
@@ -94,14 +94,14 @@ export default function AIChatbot({ isOpen, onClose }) {
           </div>
 
           {/* Messages Body */}
-          <div className="flex-1 p-4 overflow-y-auto space-y-3 bg-slate-950/90 text-xs">
+          <div className="flex-1 p-4 overflow-y-auto space-y-3 bg-[#181412]/90 text-xs">
             {messages.map((msg, index) => (
               <div
                 key={index}
                 className={`flex gap-2 ${msg.sender === 'user' ? 'justify-end' : 'justify-start'}`}
               >
                 {msg.sender === 'bot' && (
-                  <div className="w-7 h-7 rounded-full bg-indigo-600 flex items-center justify-center text-white shrink-0 mt-1">
+                  <div className="w-7 h-7 rounded-full bg-amber-700 flex items-center justify-center text-white shrink-0 mt-1">
                     <FaRobot className="w-4 h-4" />
                   </div>
                 )}
@@ -109,15 +109,15 @@ export default function AIChatbot({ isOpen, onClose }) {
                 <div
                   className={`p-3 rounded-2xl max-w-[80%] leading-relaxed ${
                     msg.sender === 'user'
-                      ? 'bg-gradient-to-r from-indigo-600 to-cyan-500 text-white rounded-br-none font-medium'
-                      : 'bg-slate-900 border border-slate-800 text-slate-200 rounded-bl-none whitespace-pre-line'
+                      ? 'bg-gradient-to-r from-amber-600 via-amber-500 to-orange-600 text-white rounded-br-none font-medium'
+                      : 'bg-[#221c18] border border-[#3d3129] text-stone-200 rounded-bl-none whitespace-pre-line'
                   }`}
                 >
                   {msg.text}
                 </div>
 
                 {msg.sender === 'user' && (
-                  <div className="w-7 h-7 rounded-full bg-cyan-500 flex items-center justify-center text-white shrink-0 mt-1">
+                  <div className="w-7 h-7 rounded-full bg-orange-500 flex items-center justify-center text-white shrink-0 mt-1">
                     <FiUser className="w-4 h-4" />
                   </div>
                 )}
@@ -127,12 +127,12 @@ export default function AIChatbot({ isOpen, onClose }) {
           </div>
 
           {/* Preset Questions Chips */}
-          <div className="px-3 py-2 bg-slate-900 border-t border-slate-800 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          <div className="px-3 py-2 bg-[#221c18] border-t border-[#3d3129] flex items-center gap-1.5 overflow-x-auto no-scrollbar">
             {presetQuestions.map((q, i) => (
               <button
                 key={i}
                 onClick={() => handleSend(q)}
-                className="whitespace-nowrap px-2.5 py-1 rounded-full bg-slate-800 hover:bg-indigo-600/50 text-[10px] text-cyan-300 font-mono border border-slate-700 transition-colors shrink-0"
+                className="whitespace-nowrap px-2.5 py-1 rounded-full bg-[#181412] hover:bg-amber-600/50 text-[10px] text-amber-400 font-mono border border-[#3d3129] transition-colors shrink-0"
               >
                 {q}
               </button>
@@ -145,18 +145,18 @@ export default function AIChatbot({ isOpen, onClose }) {
               e.preventDefault();
               handleSend();
             }}
-            className="p-3 bg-slate-900 border-t border-slate-800 flex items-center gap-2"
+            className="p-3 bg-[#221c18] border-t border-[#3d3129] flex items-center gap-2"
           >
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask SudhiBot a question..."
-              className="flex-1 bg-slate-950 text-white text-xs px-3 py-2 rounded-xl border border-slate-800 focus:outline-none focus:border-cyan-500"
+              className="flex-1 bg-[#181412] text-white text-xs px-3 py-2 rounded-xl border border-[#3d3129] focus:outline-none focus:border-amber-500"
             />
             <button
               type="submit"
-              className="p-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-500 text-white hover:opacity-90 transition-opacity"
+              className="p-2.5 rounded-xl bg-gradient-to-r from-amber-600 via-amber-500 to-orange-600 text-white hover:opacity-90 transition-opacity"
             >
               <FiSend className="w-4 h-4" />
             </button>
