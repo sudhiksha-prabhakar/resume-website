@@ -39,17 +39,24 @@ export default function CodingProfiles() {
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <span className="w-12 h-12 rounded-2xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center text-2xl shadow-sm font-mono font-bold">
-                    {profile.name.charAt(0)}
-                  </span>
+                  <div className="flex items-center gap-3">
+                    <span className="w-12 h-12 rounded-2xl bg-[#3b2a20] text-white flex items-center justify-center text-xl shadow-sm">
+                      {iconMap[profile.icon] || profile.name.charAt(0)}
+                    </span>
+                    <div>
+                      <h4 className="text-lg font-bold text-[#3b2a20] group-hover:text-[#a45a47] transition-colors">
+                        {profile.name}
+                      </h4>
+                      <p className="text-xs text-[#6e5a4d] font-mono">
+                        {profile.username}
+                      </p>
+                    </div>
+                  </div>
+
                   <span className="px-3 py-1 rounded-full bg-white text-[#3b2a20] border border-[#e3d8ca] text-[10px] font-mono font-bold">
                     {profile.badge}
                   </span>
                 </div>
-
-                <p className="text-xs text-[#6e5a4d] mb-4 font-mono">
-                  {profile.username}
-                </p>
 
                 <div className="p-4 rounded-2xl bg-[#f4eee5] border border-[#e3d8ca] mb-6">
                   <div className="text-lg font-extrabold font-mono text-[#3b2a20]">
