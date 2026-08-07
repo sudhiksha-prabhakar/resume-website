@@ -75,13 +75,17 @@ export default function About() {
                   Passionate Engineer & Problem Solver
                 </h4>
                 
-                <p className="text-[#6e5a4d] leading-relaxed text-sm sm:text-base">
-                  {personalInfo.bio}
-                </p>
-
-                <p className="text-[#6e5a4d] leading-relaxed text-sm sm:text-base">
-                  I love building full-stack web platforms that seamlessly bridge user needs with scalable backend architectures and AI intelligence. My expertise spans building microservices, AI analytics apps like <span className="font-bold text-[#3b2a20]">Green City Simulator</span>, and MERN applications like <span className="font-bold text-[#a45a47]">Airbnb Clone</span>.
-                </p>
+                {Array.isArray(personalInfo.bio) ? (
+                  personalInfo.bio.map((paragraph, index) => (
+                    <p key={index} className="text-[#6e5a4d] leading-relaxed text-sm sm:text-base font-normal">
+                      {paragraph}
+                    </p>
+                  ))
+                ) : (
+                  <p className="text-[#6e5a4d] leading-relaxed text-sm sm:text-base">
+                    {personalInfo.bio}
+                  </p>
+                )}
 
                 <div className="pt-4 border-t border-[#e3d8ca] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
                   <div className="flex items-center gap-2 text-[#3b2a20]">

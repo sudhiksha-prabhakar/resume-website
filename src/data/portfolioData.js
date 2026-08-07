@@ -8,7 +8,12 @@ export const personalInfo = {
     "Java Programmer",
     "Data Analytics Enthusiast"
   ],
-  bio: "Final-year B.E. CSE student with a strong academic record (GPA 8.91) and hands-on experience in full-stack development, data analytics, and AI integration. Proficient in Java, Python, and the MERN stack. Seeking SDE, Full-Stack, or Data engineering roles to contribute and grow professionally.",
+  bio: [
+    "I like building things that make people say, \"Wait... you made this?\"",
+    "From AI-powered applications and data analytics dashboards to full-stack platforms and backend services, I enjoy taking an idea from a blank screen to a working product.",
+    "My playground includes Java, Python, React, Node.js, MongoDB, SQL, REST APIs, Git, and cloud platforms. When I'm not coding, I'm probably debugging, learning a new framework, or pretending one more LeetCode problem won't take an hour.",
+    "I'm always curious, always building, and always looking for the next interesting problem to solve."
+  ],
   email: "sudhikshap3@gmail.com",
   phone: "+91 7019896429",
   location: "Bengaluru, Karnataka, India",
