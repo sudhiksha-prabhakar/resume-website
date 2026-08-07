@@ -4,22 +4,15 @@ import { projectsData } from '../data/portfolioData';
 import ProjectModal from './ProjectModal';
 import { FiGithub, FiExternalLink, FiMaximize2, FiStar, FiArrowRight } from 'react-icons/fi';
 
-const categories = ['All', 'AI & GenAI', 'MERN Stack', 'Python & Web'];
-
 export default function Projects() {
-  const [activeFilter, setActiveFilter] = useState('All');
   const [selectedProject, setSelectedProject] = useState(null);
-
-  const filteredProjects = activeFilter === 'All'
-    ? projectsData
-    : projectsData.filter((p) => p.category === activeFilter || (p.tags && p.tags.includes(activeFilter)));
 
   return (
     <section id="projects" className="py-20 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12">
+        <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-xs font-mono font-bold tracking-widest text-[#6e5a4d] uppercase">
             // Featured Software Works
           </h2>
@@ -29,33 +22,13 @@ export default function Projects() {
           <div className="w-16 h-1 bg-[#3b2a20] mx-auto mt-4 rounded-full" />
         </div>
 
-        {/* Filter Categories */}
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
-          {categories.map((cat) => {
-            const isActive = activeFilter === cat;
-            return (
-              <button
-                key={cat}
-                onClick={() => setActiveFilter(cat)}
-                className={`px-5 py-2.5 rounded-full text-xs font-mono font-bold transition-all duration-300 ${
-                  isActive
-                    ? 'bg-[#3b2a20] text-white shadow-md shadow-[#3b2a20]/15 scale-105'
-                    : 'bg-white text-[#3b2a20] border border-[#e3d8ca] hover:bg-[#f4eee5]'
-                }`}
-              >
-                {cat === 'All' ? '🌟 All Projects' : `# ${cat}`}
-              </button>
-            );
-          })}
-        </div>
-
         {/* Projects Grid */}
         <motion.div
           layout
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           <AnimatePresence>
-            {filteredProjects.map((project) => (
+            {projectsData.map((project) => (
               <motion.div
                 key={project.id}
                 layout
