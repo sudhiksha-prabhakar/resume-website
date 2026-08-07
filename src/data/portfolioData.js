@@ -22,7 +22,7 @@ export const personalInfo = {
 export const stats = [
   { label: "Projects Completed", value: 12, suffix: "+", description: "Real-world web & AI projects" },
   { label: "Technologies Mastered", value: 15, suffix: "+", description: "Languages, frameworks & tools" },
-  { label: "Certifications", value: 5, suffix: "+", description: "AWS, Cloud, Anthropic & Full Stack" },
+  { label: "Certifications", value: 10, suffix: "+", description: "AWS, Cloud, Anthropic & Full Stack" },
   { label: "LeetCode & DSA Solved", value: 100, suffix: "+", description: "Data Structures & Algorithms" }
 ];
 
