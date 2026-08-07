@@ -157,49 +157,49 @@ export default function Hero({ onOpenResume }) {
               <div className="absolute -inset-1.5 bg-gradient-to-r from-[#e8decb] via-[#4a2c20]/20 to-[#e3d8ca] rounded-3xl blur-lg opacity-70 group-hover:opacity-100 transition duration-500 animate-pulse-slow" />
 
               {/* Photo Container */}
-              <div className="relative rounded-3xl bg-white border border-[#e3d8ca] p-2.5 overflow-hidden shadow-xl mb-6">
+              <div className="relative rounded-3xl bg-white border border-[#e3d8ca] p-2.5 overflow-hidden shadow-xl">
                 <img
                   src={personalInfo.profileImage}
                   alt={personalInfo.name}
                   className="w-72 h-80 sm:w-80 sm:h-96 object-cover object-center rounded-2xl group-hover:scale-105 transition-transform duration-500"
                 />
                 
-                {/* Bottom Overlay Gradient */}
-                <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#3b2a20] via-[#3b2a20]/80 to-transparent flex items-end p-5 z-10">
+                {/* Bottom Overlay Gradient with Name */}
+                <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#3b2a20] via-[#3b2a20]/80 to-transparent flex items-end p-6 z-10">
                   <div>
-                    <h3 className="text-white font-extrabold text-xl font-mono tracking-tight">{personalInfo.name}</h3>
-                    <p className="text-xs text-[#e8decb] font-semibold mt-0.5">Full-Stack &amp; AI Developer</p>
+                    <h3 className="text-white font-extrabold text-2xl font-mono tracking-tight">{personalInfo.name}</h3>
+                    <p className="text-xs text-[#e8decb] font-semibold mt-1">Full-Stack &amp; AI Developer</p>
                   </div>
                 </div>
               </div>
 
-              {/* Floating Badge 1: GPA */}
+              {/* Floating Badge 1: Core Stack (Top-Left) */}
               <motion.div
-                className="absolute -top-4 -right-4 glass-card p-3.5 rounded-2xl flex items-center gap-3 shadow-md border border-[#e3d8ca] z-20"
-                animate={{ y: [0, -8, 0] }}
+                className="absolute -top-6 -left-4 sm:-left-6 glass-card p-3 rounded-2xl flex items-center gap-3 shadow-lg border border-[#e3d8ca] z-20 bg-white/95 backdrop-blur-md"
+                animate={{ y: [0, -6, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
               >
-                <div className="w-10 h-10 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center font-bold">
-                  <FiAward className="w-6 h-6" />
+                <div className="w-10 h-10 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center shrink-0">
+                  <FiCode className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-xs text-[#6e5a4d] font-medium">Academic Record</div>
-                  <div className="text-sm font-bold text-[#3b2a20]">8.91 / 10 GPA</div>
+                  <div className="text-[10px] text-[#6e5a4d] font-semibold uppercase tracking-wider">Core Stack</div>
+                  <div className="text-xs font-bold text-[#3b2a20]">MERN • Python • Java</div>
                 </div>
               </motion.div>
 
-              {/* Floating Badge 2: AI & Web Tech */}
+              {/* Floating Badge 2: GPA (Top-Right) */}
               <motion.div
-                className="absolute -bottom-8 -left-6 sm:-bottom-8 sm:-left-10 glass-card p-3.5 rounded-2xl flex items-center gap-3 shadow-lg border border-[#e3d8ca] z-20 bg-white/95 backdrop-blur-md"
-                animate={{ y: [0, 8, 0] }}
-                transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
+                className="absolute -top-6 -right-4 sm:-right-6 glass-card p-3 rounded-2xl flex items-center gap-3 shadow-lg border border-[#e3d8ca] z-20 bg-white/95 backdrop-blur-md"
+                animate={{ y: [0, 6, 0] }}
+                transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
               >
-                <div className="w-10 h-10 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center">
-                  <FiCode className="w-6 h-6" />
+                <div className="w-10 h-10 rounded-xl bg-[#e8decb] text-[#3b2a20] flex items-center justify-center shrink-0">
+                  <FiAward className="w-5 h-5 text-[#a45a47]" />
                 </div>
                 <div>
-                  <div className="text-xs text-[#6e5a4d] font-medium">Core Stack</div>
-                  <div className="text-sm font-bold text-[#3b2a20]">MERN • Python • Java</div>
+                  <div className="text-[10px] text-[#6e5a4d] font-semibold uppercase tracking-wider">Academic Record</div>
+                  <div className="text-xs font-bold text-[#3b2a20]">8.91 / 10 GPA</div>
                 </div>
               </motion.div>
             </div>
