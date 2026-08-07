@@ -81,7 +81,7 @@ export default function Experience() {
 
                       {/* Tech Pills */}
                       <div className="flex flex-wrap gap-1.5 pt-4 border-t border-[#e3d8ca]">
-                        {exp.skills.map((s, sIdx) => (
+                        {(exp.skillsUsed || []).map((s, sIdx) => (
                           <span
                             key={sIdx}
                             className="px-2.5 py-1 rounded-lg bg-[#f4eee5] text-[#3b2a20] text-[11px] font-mono font-semibold"

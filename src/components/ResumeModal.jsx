@@ -14,7 +14,7 @@ export default function ResumeModal({ isOpen, onClose }) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           onClick={onClose}
-          className="fixed inset-0 bg-slate-950/80 backdrop-blur-md"
+          className="fixed inset-0 bg-[#3b2a20]/40 backdrop-blur-md"
         />
 
         <motion.div
