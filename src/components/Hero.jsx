@@ -84,8 +84,9 @@ export default function Hero({ onOpenResume }) {
 
             {/* Bio */}
             <p className="text-base sm:text-lg text-[#6e5a4d] max-w-2xl leading-relaxed">
-              Final-year Computer Science Engineering student at Jyothy Institute of Technology (GPA: 8.91). 
-              Crafting intelligent web applications with <span className="font-bold text-[#3b2a20]">React, MERN, Java, Python</span>, and <span className="font-bold text-[#a45a47]">Generative AI</span>.
+              Building today what I'll proudly deploy tomorrow.
+              <br />
+              I'm a Computer Science student who loves transforming ideas into full-stack products—from intuitive frontends to scalable backends—with <span className="font-bold text-[#3b2a20]">Java, Python, React, MERN, Cloud</span>, and <span className="font-bold text-[#a45a47]">Generative AI</span>.
             </p>
 
             {/* Highlights Grid Pills */}
